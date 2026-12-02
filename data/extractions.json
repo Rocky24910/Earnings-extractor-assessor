@@ -1977,5 +1977,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
     "saved_at": "2026-12-02T06:08:26+08:00"
+  },
+  {
+    "cik": "1477720",
+    "company": "Asana, Inc.",
+    "accession": "0001628280-26-076465",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 219.26,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 219,260"
+      },
+      "operating_income": {
+        "value": -31.64,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (31,640)"
+      },
+      "net_income": {
+        "value": -33.168,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (33,168)"
+      },
+      "diluted_eps": {
+        "value": -0.14,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.14)"
+      }
+    },
+    "guidance": {
+      "text": "Asana expects fourth-quarter fiscal 2027 revenues of $221 million to $223 million, growth of about 8% year over year.",
+      "quote": "Revenues of $221 million to $223 million, representing year-over-year growth of approximately 8%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the business strengthened again, with better retention and the fastest growth in $100,000-plus customers in six quarters.",
+        "quote": "Our business strengthened again this quarter, with improving retention and the number of customers spending $100,000 or more growing at its fastest pace in six quarters"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says revenue beat the top of guidance and non-GAAP operating margin rose about 230 basis points.",
+        "quote": "Q3 revenue exceeded the high end of our guidance, and non-GAAP operating margin expanded approximately 230 basis points year over year"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says lower infrastructure and model costs and cost discipline allow reinvestment while margins expand.",
+        "quote": "Lower infrastructure and model costs, together with continued cost discipline, enable us to reinvest in our agentic applications and still expand margins."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its full-year revenue and non-GAAP operating income guidance.",
+        "quote": "Based on our Q3 performance and outlook, we are raising our full-year revenue and non-GAAP operating income guidance."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the business strengthened again, and the CFO speaks of beating guidance, expanding margins and raising the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1477720-0001628280-26-076465.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
+    "saved_at": "2026-12-03T06:07:59+08:00"
+  },
+  {
+    "cik": "794367",
+    "company": "Macy's, Inc.",
+    "accession": "0001628280-26-076604",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 4927,
+        "unit": "USD millions",
+        "quote": "Total revenue | 4,927"
+      },
+      "operating_income": {
+        "value": 30,
+        "unit": "USD millions",
+        "quote": "Operating income | 30"
+      },
+      "net_income": {
+        "value": 16,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 16"
+      },
+      "diluted_eps": {
+        "value": 0.06,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 0.06"
+      }
+    },
+    "guidance": {
+      "text": "Macy's, Inc. expects fiscal 2026 net sales of $21.725 billion to $21.825 billion.",
+      "quote": "Net sales1 | $21.725 billion to $21.825 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says results came in ahead of guidance and the Bold New Chapter strategy kept making progress.",
+        "quote": "Our team delivered results ahead of guidance this quarter and continued to make steady progress on the Bold New Chapter"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the outlook was raised for a third time this year, on execution and confidence in the strategy.",
+        "quote": "We increased our outlook for a third time this year driven by strong execution and ongoing confidence in the strategy."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company says macroeconomic and geopolitical factors could influence discretionary spending.",
+        "quote": "The company continues to recognize that there are macroeconomic and geopolitical factors that could influence discretionary spend."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of results ahead of guidance, strong execution and a third outlook raise, while noting macroeconomic factors."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/794367-0001628280-26-076604.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
+    "saved_at": "2026-12-03T06:07:59+08:00"
   }
 ]
