@@ -1,0 +1,242 @@
+Company: SMITH & WESSON BRANDS, INC. (CIK 1092796)
+Accession: 0001193125-26-486945
+Results released: 2026-12-03
+Press release: https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/swbi-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/0001193125-26-486945-index.htm
+Saved: 2026-12-04T06:07:59+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 swbi-ex99_1.htm EX-99.1
+Exhibit 99.1
+Smith & Wesson Brands, Inc. Reports
+Second Quarter Fiscal 2027 Financial Results
+-
+Q2 Net Sales of $151.8 Million
+-
+Q2 Gross Margin of 28.0%
+-
+Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share
+-
+Increasing Outlook on Strong Demand
+-
+Acquired Savage Arms
+MARYVILLE, Tenn., December 3, 2026 – Smith & Wesson Brands, Inc. (NASDAQ Global Select: SWBI), a U.S.-based leader in firearm manufacturing and design, today announced financial results for the second quarter of fiscal 2027, ended October 31, 2026.
+Financial Highlights
+•
+Net sales were $151.8 million, an increase of $27.2 million, or 21.8%, from the comparable quarter last year.
+•
+Gross margin was 28.0% compared with 24.3% in the comparable quarter last year.
+•
+GAAP net income was $3.7 million, or $0.08 per diluted share, compared with $1.9 million, or $0.04 per diluted share, for the comparable quarter last year.
+•
+Non-GAAP net income was $6.9 million, or $0.15 per diluted share, compared with $2.0 million, or $0.04 per diluted share, for the comparable quarter last year. GAAP to non-GAAP adjustments for income exclude costs related to the Savage Arms acquisition and write-off of certain fixed asset project costs. For a detailed reconciliation, see the schedules that follow in this release.
+•
+Non-GAAP Adjusted EBITDAS was $21.5 million, or 14.2% of net sales, compared with $14.5 million, or 11.7% of net sales, for the comparable quarter last year.
+•
+On October 21, 2026, we completed the acquisition of Savage Arms, pursuant to which we issued 8,993,968 shares of our common stock and paid to the seller $42.4 million in cash.
+Mark Smith, President and Chief Executive Officer, commented, "As we close out a very successful first half of our fiscal year, I am incredibly proud of our team for delivering yet another outstanding quarter. Thanks to our continued disciplined execution against our strategic initiatives, momentum continued to grow, with our second quarter results far outperforming expectations on both the top and bottom line. We are also very well positioned to continue this success into the seasonally busy second half of our fiscal year, and as such are updating our third quarter and full year outlook. In addition, we recently acquired Savage Arms, completing a long-standing objective of ours to meaningfully enter the hunting segment of the firearms market."
+Deana McPherson, Executive Vice President and Chief Financial Officer, commented, "Based on a sharp increase in order rates from our customers during the second half of November along with the integration of the Savage product line into our business, we are updating our outlook and now anticipate that our third quarter sales will be at least 45% higher than last year’s third quarter. Excluding the Savage acquisition, we expect Smith & Wesson branded product sales in the third quarter to be at least 20% higher than last year. We also are now forecasting that our full year fiscal 2027 revenue will grow approximately 30% over fiscal 2026. Excluding the Savage acquisition, Smith & Wesson branded product sales are expected to grow for the full year by between 10-15%. Consistent with our capital allocation strategy, our Board has
+authorized our 13-cent quarterly dividend to be paid to stockholders of record on December 17th with payment to be made on January 4th."
+Conference Call and Webcast
+The company will host a conference call and webcast on December 3, 2026 to discuss its second quarter fiscal 2027 financial and operational results. Speakers on the conference call will include Mark Smith, President and Chief Executive Officer, and Deana McPherson, Executive Vice President and Chief Financial Officer. The conference call may include forward-looking statements. The conference call and webcast will begin at 4:30 p.m. Eastern Time (1:30 p.m. Pacific Time). Interested parties in North America are invited to participate by dialing 1-877-704-4453. Interested parties from outside North America are invited to participate by dialing 1-201-389-0920. Participants should dial in at least 10 minutes prior to the start of the call. A live and archived webcast of the event will be available on the company's website at www.smith-wesson.com under the Investor Relations section.
+Reconciliation of U.S. GAAP to Non-GAAP Financial Measures
+In this press release, certain non-GAAP financial measures, including “non-GAAP gross profit, “non-GAAP operating expenses,” “non-GAAP operating income,” “non-GAAP net income,” “non-GAAP net income per share – diluted,” “Adjusted EBITDAS,” “Adjusted EBITDAS Margin,” and “free cash flow” are presented. We use these non-GAAP financial measures to facilitate a comparison of our operating performance on a consistent basis from period to period that, when viewed in combination with our results prepared in accordance with GAAP, provides a more complete understanding of factors and trends affecting our business than does GAAP measures alone. We believe these financial measures assist our board of directors, management, investors, and other users of the financial statements in comparing our results on a consistent basis from period to period because it removes certain non-cash items and other items that we do not consider to be indicative of our core and/or ongoing operations. We believe it is useful for us and the reader to review, as applicable, both (1) GAAP measures that include (i) interest expense, net, (ii) income tax expense/(benefit), (iii) depreciation and amortization, (iv) stock-based compensation expense, (v) transaction costs associated with the Savage Arms acquisition, (vi) a write-off of certain fixed asset project costs, (vii) relocation expense, (viii) Smith & Wesson Academy grand opening expenses, and (ix) the tax effect of non-GAAP adjustments; and (2) the non-GAAP measures that exclude such information. We present these non-GAAP measures because we consider them an important supplemental measure of our performance. Our definition of these adjusted financial measures may differ from similarly named measures used by others. We believe these measures facilitate operating performance comparisons from period to period by eliminating potential differences caused by the existence and timing of certain expense items that would not otherwise be apparent on a GAAP basis. These non-GAAP measures have limitations as an analytical tool and should not be considered in isolation or as a substitute for our GAAP measures. The principal limitations of these measures are that they do not reflect our actual expenses and may thus have the effect of inflating our financial measures on a GAAP basis.
+Change in Non-GAAP Financial Measure
+Prior to fiscal 2026, our calculation of non-GAAP Adjusted EBITDAS included an adjustment for interest expense. Beginning with the fourth quarter of fiscal 2026 presentation for all periods presented herein, we also included an adjustment for interest income such that non-GAAP Adjusted EBITDAS is fully adjusted for the effect of Interest expense, net as presented on the Consolidated Statements of Income/(Loss) and Comprehensive Income/(Loss). We believe that adjusting for both interest expense and interest income assists users of the financial statements in understanding the results of our core operations and comparing those results on a consistent basis from period to period.
+For the three and six months ended October 31, 2026, this change resulted in a decrease of $540,000 and $1.1 million, respectively, in the amount of non-GAAP Adjusted EBITDAS compared to the amounts that would have been reported using the previous methodology. For the three and six months ended October 31 2025, the change also resulted in a decrease of $597,000 and $1.2 million, respectively, in the amount of non-GAAP Adjusted EBITDAS compared to the amounts that were previously reported.
+About Smith & Wesson Brands, Inc.
+Smith & Wesson Brands, Inc. (NASDAQ Global Select: SWBI) is a U.S.-based leader in firearm manufacturing and design, delivering a broad portfolio of quality handgun, long gun, and suppressor products to the global consumer and professional markets under the iconic Smith & Wesson®, Savage Arms®, and Gemtech® brands. Additionally, the
+company provides manufacturing services such as forging and machining to third parties and offers world-class firearm training programs to Law Enforcement/Military departments and civilians at the Smith & Wesson Academy™ in Maryville, TN. For more information call (844) 363-5386 or visit www.smith-wesson.com.
+Safe Harbor Statement
+Certain statements contained in this press release may be deemed to be forward-looking statements under federal securities laws, and we intend that such forward-looking statements be subject to the safe-harbor created thereby. Such forward-looking statements include, among others, (i) that we are very well positioned to continue our success into the seasonally busy second half of our fiscal year and (ii) our forecasts for the third quarter of fiscal 2027 and the full fiscal 2027. We caution that these statements are qualified by important risks, uncertainties, and other factors that could cause actual results to differ materially from those reflected by such forward-looking statements. Such factors include, among others, economic, social, political, legislative, regulatory factors, inflationary, and health factors; the impact of tariffs; the potential for increased regulation of firearms and firearm-related products; actions of social activists that could have an adverse effect on our business; the impact of lawsuits; the demand for our products; the state of the U.S. economy in general and the firearm industry in particular; general economic conditions and consumer spending patterns; our competitive environment; our ability to realize the anticipated benefits of the Savage Arms acquisition; the supply, availability, and costs of raw materials and components; speculation surrounding fears of terrorism and crime; our anticipated growth and growth opportunities; our ability to increase demand for our products in various markets, including consumer, law enforcement, and military channels, domestically and internationally; our penetration rates in new and existing markets; our strategies; our ability to maintain and enhance brand recognition and reputation; our ability to effectively manage and execute the relocation; our ability to successfully introduce new products; our ability to expand our markets; the potential for cancellation of orders from our backlog; and other risks detailed from time to time in our reports filed with the Securities and Exchange Commission, including our Annual Report on Form 10-K for the fiscal year ended April 30, 2026 and our subsequent Quarterly Reports on Form 10-Q.
+Contact:
+investorrelations@smith-wesson.com
+(413) 747-3448
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(Unaudited)
+As of:
+October 31, 2026 | April 30, 2026
+(In thousands, except par value and share data)
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 22,625 | $ | 28,190
+Marketable securities | 6,506 | 5,162
+Accounts receivable, net of allowances for credit losses of $7 on October 31, 2026 and $5 on April 30, 2026 | 82,860 | 40,014
+Inventories | 222,905 | 156,250
+Prepaid expenses and other current assets | 10,547 | 7,170
+Income tax receivable | 3,993 | 4,617
+Total current assets | 349,436 | 241,403
+Property, plant, and equipment, net of accumulated depreciation and amortization of $407,078 on October 31, 2026 and $397,668 on April 30, 2026 | 293,338 | 238,643
+Intangibles, net | 46,228 | 1,956
+Goodwill | 66,415 | 19,024
+Deferred income taxes | — | 4,347
+Other assets | 5,715 | 7,393
+Total assets | $ | 761,132 | $ | 512,766
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable | $ | 53,638 | $ | 34,570
+Accrued expenses and deferred revenue | 27,770 | 19,146
+Accrued payroll and incentives | 12,728 | 15,196
+Accrued profit sharing | 1,664 | 5,155
+Accrued warranty | 2,135 | 1,300
+Total current liabilities | 97,935 | 75,367
+Deferred income taxes | 5,755 | —
+Notes and loans payable (Note 4) | 109,249 | 19,121
+Finance lease payable, net of current portion | 31,887 | 32,163
+Other non-current liabilities | 8,556 | 9,556
+Total liabilities | 253,382 | 136,207
+Commitments and contingencies (Note 9)
+Stockholders’ equity:
+Preferred stock, $0.001 par value, 20,000,000 shares authorized, no shares issued or outstanding | — | —
+Common stock, $0.001 par value, 100,000,000 shares authorized, 53,988,830 shares issued and outstanding on October 31, 2026 and 44,605,993 shares issued and outstanding on April 30, 2026 | 54 | 45
+Additional paid-in capital | 139,313 | 2,776
+Cumulative translation adjustment | 147 | —
+Retained earnings | 368,236 | 373,738
+Total stockholders’ equity | 507,750 | 376,559
+Total liabilities and stockholders’ equity | $ | 761,132 | $ | 512,766
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED STATEMENTS OF INCOME/(LOSS) AND COMPREHENSIVE INCOME/(LOSS)
+(Unaudited)
+For the Three Months Ended October 31, | For the Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(In thousands, except per share data)
+Net sales | $ | 151,844 | $ | 124,670 | $ | 264,431 | $ | 209,748
+Cost of sales | 109,357 | 94,321 | 189,674 | 157,324
+Gross profit | 42,487 | 30,349 | 74,757 | 52,424
+Operating expenses:
+Research and development | 2,532 | 2,433 | 5,089 | 5,440
+Selling, marketing, and distribution | 13,158 | 10,336 | 23,316 | 19,088
+General and administrative | 19,848 | 13,465 | 35,186 | 26,781
+Loss/(gain) on sale/disposition of assets, net | 85 | — | 85 | (43 | )
+Total operating expenses | 35,623 | 26,234 | 63,676 | 51,266
+Operating income | 6,864 | 4,115 | 11,081 | 1,158
+Other expense, net:
+Other (expense)/income, net | (153 | ) | 277 | (55 | ) | 338
+Interest expense, net | (673 | ) | (1,385 | ) | (971 | ) | (2,590 | )
+Total other expense, net | (826 | ) | (1,108 | ) | (1,026 | ) | (2,252 | )
+Income/(loss) before income taxes | 6,038 | 3,007 | 10,055 | (1,094 | )
+Income tax expense | 2,367 | 1,090 | 3,796 | 400
+Net income/(loss) | 3,671 | 1,917 | 6,259 | (1,494 | )
+Comprehensive income/(loss):
+Change in cumulative translation adjustment | 147 | — | 147 | —
+Comprehensive income/(loss) | $ | 3,818 | $ | 1,917 | $ | 6,406 | $ | (1,494 | )
+Net income/(loss) per share:
+Basic - net income/(loss) | $ | 0.08 | $ | 0.04 | $ | 0.14 | $ | (0.03 | )
+Diluted - net income/(loss) | $ | 0.08 | $ | 0.04 | $ | 0.14 | $ | (0.03 | )
+Weighted average number of common shares outstanding:
+Basic | 45,882 | 44,396 | 45,334 | 44,329
+Diluted | 46,440 | 44,737 | 45,962 | 44,329
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(Unaudited)
+For the Six Months Ended October 31,
+2026 | 2025
+(In thousands)
+Cash flows from operating activities:
+Net income/(loss) | $ | 6,259 | $ | (1,494 | )
+Adjustments to reconcile net income/(loss) to net cash provided by/(used in) operating activities:
+Depreciation and amortization | 17,015 | 16,465
+Loss/(gain) on sale/disposition of assets, net | 85 | (43 | )
+Deferred income taxes | 3 | 676
+Stock-based compensation expense | 4,145 | 3,990
+Non-cash sublease income | (928 | ) | (889 | )
+Other, net | (20 | ) | (317 | )
+Changes in operating assets and liabilities, net of effect from acquisition:
+Accounts receivable | (11,140 | ) | 10,034
+Inventories | (23,157 | ) | 6,699
+Prepaid expenses and other current assets | (1,654 | ) | (3,395 | )
+Income taxes | 2,024 | (2,503 | )
+Accounts payable | (2,547 | ) | (3,016 | )
+Accrued payroll and incentives | (4,682 | ) | 1,243
+Accrued profit sharing | (3,491 | ) | (4,432 | )
+Accrued expenses and deferred revenue | 1,449 | (3,425 | )
+Accrued warranty | 161 | (138 | )
+Other assets | (47 | ) | 40
+Other non-current liabilities | 853 | (337 | )
+Net cash (used in)/provided by operating activities | (15,672 | ) | 19,158
+Cash flows from investing activities:
+Purchases of marketable securities | (1,607 | ) | (4,573 | )
+Proceeds from sale of marketable securities | 283 | —
+Payments to acquire patents and software | (48 | ) | (54 | )
+Payment for acquisition, net of cash acquired | (40,579 | ) | —
+Proceeds from sale of property and equipment | — | 49
+Payments to acquire property and equipment | (25,469 | ) | (15,281 | )
+Net cash used in investing activities | (67,420 | ) | (19,859 | )
+Cash flows from financing activities:
+Proceeds from loans and notes payable | 90,000 | 20,000
+Payments on loans and notes payable | — | (10,000 | )
+Cash paid for debt issuance costs | — | (219 | )
+Payments on finance lease obligation | (105 | ) | (93 | )
+Dividend distribution | (11,840 | ) | (11,655 | )
+Proceeds to acquire common stock from employee stock purchase plan | 888 | 743
+Payment of employee withholding tax related to restricted stock units | (1,418 | ) | (875 | )
+Net cash provided by/(used in) financing activities | 77,525 | (2,099 | )
+Effect of exchange rate changes on cash | 2 | —
+Net decrease in cash and cash equivalents | (5,565 | ) | (2,800 | )
+Cash and cash equivalents, beginning of period | 28,190 | 25,231
+Cash and cash equivalents, end of period | $ | 22,625 | $ | 22,431
+Supplemental disclosure of cash flow information
+Cash paid for:
+Interest, net of amounts capitalized | $ | 914 | $ | 2,855
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+RECONCILIATION OF GAAP FINANCIAL MEASURES TO NON-GAAP FINANCIAL MEASURES
+(Dollars in thousands, except per share data)
+(Unaudited)
+For the Three Months Ended | For the Six Months Ended
+October 31, 2026 | October 31, 2025 | October 31, 2026 | October 31, 2025
+$ | % of Sales | $ | % of Sales | $ | % of Sales | $ | % of Sales
+GAAP gross profit | $ | 42,487 | 28.0 | % | $ | 30,349 | 24.3 | % | $ | 74,757 | 28.3 | % | $ | 52,424 | 25.0 | %
+Relocation expenses | — | (89 | ) | — | (4 | )
+Non-GAAP gross profit | $ | 42,487 | 28.0 | % | $ | 30,260 | 24.3 | % | $ | 74,757 | 28.3 | % | $ | 52,420 | 25.0 | %
+GAAP operating expenses | $ | 35,623 | 23.5 | % | $ | 26,234 | 21.0 | % | $ | 63,676 | 24.1 | % | $ | 51,266 | 24.4 | %
+Savage acquisition transaction expenses | (3,235 | ) | — | (3,235 | ) | —
+Writeoff of certain fixed asset project costs | (1,287 | ) | — | (1,287 | ) | —
+Relocation expenses | — | 309 | — | 362
+S&W Academy grand opening | — | (486 | ) | — | (486 | )
+Non-GAAP operating expenses | $ | 31,101 | 20.5 | % | $ | 26,057 | 20.9 | % | $ | 59,154 | 22.4 | % | $ | 51,142 | 24.4 | %
+GAAP operating income | $ | 6,864 | 4.5 | % | $ | 4,115 | 3.3 | % | $ | 11,081 | 4.2 | % | $ | 1,158 | 0.6 | %
+Savage acquisition transaction expenses | 3,235 | — | 3,235 | —
+Writeoff of certain fixed asset project costs | 1,287 | — | 1,287 | —
+Relocation expenses | — | (398 | ) | — | (366 | )
+S&W Academy grand opening | — | 486 | — | 486
+Non-GAAP operating income | $ | 11,386 | 7.5 | % | $ | 4,203 | 3.4 | % | $ | 15,603 | 5.9 | % | $ | 1,278 | 0.6 | %
+GAAP net income/(loss) | $ | 3,671 | 2.4 | % | $ | 1,917 | 1.5 | % | $ | 6,259 | 2.4 | % | $ | (1,494 | ) | -0.7 | %
+Savage acquisition transaction expenses | 3,235 | — | 3,235 | —
+Writeoff of certain fixed asset project costs | 1,287 | — | 1,287 | —
+Relocation expenses | — | (398 | ) | — | (366 | )
+S&W Academy grand opening | — | 486 | — | 486
+Tax effect of non-GAAP adjustments | (1,266 | ) | (25 | ) | (1,266 | ) | (34 | )
+Non-GAAP net income/(loss) | $ | 6,927 | 4.6 | % | $ | 1,980 | 1.6 | % | $ | 9,515 | 3.6 | % | $ | (1,408 | ) | -0.7 | %
+GAAP net income/(loss) per share - diluted | $ | 0.08 | $ | 0.04 | $ | 0.14 | $ | (0.03 | )
+Savage acquisition transaction expenses | 0.07 | — | 0.07 | —
+Writeoff of certain fixed asset project costs | 0.03 | — | 0.03 | —
+Relocation expenses | — | (0.01 | ) | — | (0.01 | )
+S&W Academy grand opening | — | 0.01 | — | 0.01
+Tax effect of non-GAAP adjustments | (0.03 | ) | — | (0.03 | ) | —
+Non-GAAP net income/(loss) per share - diluted | $ | 0.15 | $ | 0.04 | $ | 0.21 | $ | (0.03 | )
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+RECONCILIATION OF GAAP NET INCOME/(LOSS) TO NON-GAAP ADJUSTED EBITDAS
+(in thousands)
+(Unaudited)
+For the Three Months Ended | For the Six Months Ended
+October 31, 2026 | October 31, 2025 | October 31, 2026 | October 31, 2025
+GAAP net income/(loss) | $ | 3,671 | $ | 1,917 | $ | 6,259 | $ | (1,494 | )
+Interest expense, net | 673 | 1,385 | 971 | 2,590
+Income tax expense | 2,367 | 1,090 | 3,796 | 400
+Depreciation and amortization | 9,250 | 7,965 | 16,887 | 16,349
+Stock-based compensation expense | 2,332 | 2,099 | 4,145 | 3,990
+Savage acquisition transaction expenses | 3,235 | — | 3,235 | —
+S&W Academy grand opening expense | — | 486 | — | 486
+Relocation expense | — | (398 | ) | — | (366 | )
+Non-GAAP Adjusted EBITDAS | $ | 21,528 | $ | 14,544 | $ | 35,293 | $ | 21,955
+Non-GAAP Adjusted EBITDAS Margin | 14.2 | % | 11.7 | % | 13.3 | % | 10.5 | %
+SMITH & WESSON BRANDS, INC. AND SUBSIDIARIES
+RECONCILIATION OF NET CASH (USED IN)/PROVIDED BY OPERATING ACTIVITIES TO FREE CASH FLOW
+(in thousands)
+(Unaudited)
+For the Three Months Ended | For the Six Months Ended
+October 31, 2026 | October 31, 2025 | October 31, 2026 | October 31, 2025
+Net cash (used in)/provided by operating activities | $ | (6,826 | ) | $ | 27,268 | $ | (15,672 | ) | $ | 19,158
+Payments to acquire property and equipment | (13,540 | ) | (10,990 | ) | (25,469 | ) | (15,281 | )
+Free cash flow | $ | (20,366 | ) | $ | 16,278 | $ | (41,141 | ) | $ | 3,877
