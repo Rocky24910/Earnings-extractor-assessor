@@ -2241,5 +2241,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm",
     "saved_at": "2026-12-04T06:07:59+08:00"
+  },
+  {
+    "cik": "711404",
+    "company": "COOPER COMPANIES, INC.",
+    "accession": "0001628280-26-077124",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1074.6,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,074.6"
+      },
+      "operating_income": {
+        "value": 184.0,
+        "unit": "USD millions",
+        "quote": "Operating income | 184.0"
+      },
+      "net_income": {
+        "value": 110.9,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 110.9"
+      },
+      "diluted_eps": {
+        "value": 0.58,
+        "unit": "USD per share",
+        "quote": "Earnings per share - diluted | $ | 0.58"
+      }
+    },
+    "guidance": {
+      "text": "Cooper expects total revenue of $1.027 to $1.037 billion for the first quarter of fiscal 2027, with organic growth of 3% to 4%.",
+      "quote": "Fiscal first quarter 2027 total revenue of $1.027 - $1.037 billion (organic growth of 3% to 4%)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The Executive Chair says fiscal 2026 ended on a positive note across the businesses.",
+        "quote": "We finished fiscal 2026 on a positive note across our businesses"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company says the non-GAAP operating margin fell to 24% from 27%, mainly because of investment in commercial capabilities and innovation.",
+        "quote": "On a non-GAAP basis, operating margin was 24% compared with 27% in the prior year period, driven primarily by incremental investments in commercial capabilities and innovation to support future growth."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross margin rose to 66% from 61%, helped by mix and by reorganisation costs in the prior year.",
+        "quote": "Gross margin of 66% compared with 61% in last year’s fourth quarter, driven by favorable mix and costs related to reorganization activity in the prior year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The Board's top priority is to appoint the right CEO, while it focuses on commercial excellence, efficiency and product innovation.",
+        "quote": "Our number one priority as a Board is to bring on the right CEO. At the same time, we remain focused on driving long-term performance through commercial excellence, greater operational efficiency, and accelerated product innovation."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The Executive Chair calls the year positive, but the focus is on finding a new CEO, and the release notes a lower non-GAAP operating margin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/711404-0001628280-26-077124.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
+    "saved_at": "2026-12-05T06:08:02+08:00"
+  },
+  {
+    "cik": "1528396",
+    "company": "Guidewire Software, Inc.",
+    "accession": "0001528396-26-000080",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.369,
+        "unit": "USD millions",
+        "quote": "Total revenue | 381,369"
+      },
+      "operating_income": {
+        "value": 31.695,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 31,695"
+      },
+      "net_income": {
+        "value": 35.234,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 35,234"
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "GAAP diluted net income per share was $0.42"
+      }
+    },
+    "guidance": {
+      "text": "Guidewire expects total revenue of $403 million to $409 million for the second quarter of fiscal 2027, on a standalone basis.",
+      "quote": "Total revenue between $403 million and $409 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2027 has started well, with ARR ahead of the company's outlook.",
+        "quote": "We’re off to a great start to fiscal year 2027 with ARR ahead of our outlook"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says ARR, total revenue and operating income all came in above the high end of the outlook.",
+        "quote": "First quarter results came in above the high end of our outlook for ARR, total revenue, and operating income"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CFO says ARR grew 19% year on year in constant currency, reflecting strong demand.",
+        "quote": "ARR growth of 19% year-over-year on a constant currency basis reflects strong demand for our platform and the durability and visibility that come from our customers’ multi-year commitments."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a great start to the year and the CFO says results beat the high end of the outlook, citing strong demand."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1528396-0001528396-26-000080.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm",
+    "saved_at": "2026-12-05T06:08:02+08:00"
   }
 ]
