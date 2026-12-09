@@ -1,0 +1,355 @@
+Company: JOHN WILEY & SONS, INC. (CIK 107140)
+Accession: 0001628280-26-077832
+Results released: 2026-12-08
+Press release: https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/0001628280-26-077832-index.htm
+Saved: 2026-12-10T06:07:39+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex991earningsrelease.htm EX-99.1
+Strong Research Growth and AI Momentum Drive Wiley’s Second Quarter 2027 Results
+December 8, 2026 - Hoboken, NJ – Wiley (NYSE: WLY), a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation, and learning, today reported results for the second quarter ended October 31, 2026.
+Second Quarter Summary
+•GAAP performance vs. prior year: Revenue of $457 million vs. $422 million up 8%; Operating Income of $77 million up 5% and margin of 16.8%; and Diluted Earnings Per Share (EPS) of $0.80 down 5% mainly due to the impact of Emerald acquisition-related costs and interest expense.
+•Adjusted Results at constant currency: Adjusted Revenue of $457 million up 9% at constant currency; Adjusted Operating Income of $86 million up 9% and margin of 18.8%; Adjusted EBITDA of $124 million up 8% and margin of 27%; and Adjusted EPS of $1.19 up 10%.
+•Delivered 16% revenue growth (+8% organic) in Research driven by global demand to publish and license.
+•Realized $26 million of AI revenue vs. $6 million in prior year period, with demand materializing across verticals, customers, and applications; $40 million realized year-to-date; over $150 million since 2024.
+•Reduced Corporate Expenses (Adjusted EBITDA) by 6% at constant currency as part of cost savings initiatives.
+Management Commentary
+“Demand for trusted science has never been greater,” said Matthew Kissner, President and CEO. “Research continues to grow on multiple fronts, with more researchers choosing Wiley and more institutions renewing a portfolio they consider essential. AI is only as good as the data that fuels it, and the most trusted data in science runs through Wiley—from drug discovery and clinical trials with the world’s leading pharma companies to point-of-care and lab analytics with a growing number of AI innovators. We signed our first model training agreement in financial services, and, in healthcare and life sciences, our largest Clinical Outcome Assessment deal to date. We are investing in our compounding growth engines, including new intelligent platforms for corporate and academic audiences launching in 2027, while maintaining a capital-light model, driving multi-year margin expansion, and allocating capital with discipline.”
+Financial Summary
+Please see accompanying financial tables for more detail.
+Research
+•Q2 Research revenue of $323 million was up 16% as reported and at constant currency or 8% organic excluding Emerald. Article submissions and output rose by 28% and 10%, respectively, with robust growth across all key geographies. Year-to-date, Research revenue was up 10% as reported and at constant currency, including $37 million of revenue contribution from Emerald.
+•Q2 Adjusted EBITDA of $104 million was up 12% as reported and 13% at constant currency driven by revenue growth. Adjusted EBITDA margin for the quarter was 32.3% vs. 33.5% in the prior year period due to revenue mix and investments in growth and platform development. Year-to-date, Research Adjusted EBITDA was up 11% as reported and at constant currency, with margin rising from 30.9% to 31.0%.
+Learning
+•Q2 Learning revenue of $135 million was down 6% as reported and at constant currency due to market-related softness in both Academic and Professional. Academic was down 6% mainly due to print declines. Professional was down 8% due to lower consumer spending on books and lower corporate spending on learning and development programs. Year-to-date, Learning revenue was down 12% as reported and at constant currency partly due to a challenging prior year comparable, with AI licensing revenue of $2 million year-to-date vs. $14 million in the prior year period.
+•Q2 Adjusted EBITDA of $53 million for the quarter was down 8% as reported and at constant currency due to lower revenue offsetting restructuring savings. Adjusted EBITDA margin was 39.2% down from 40.1%. Year-to-date, Learning Adjusted EBITDA was down 25% as reported and at constant currency partly due to the prior year comparable.
+Corporate Expenses
+“Corporate Expenses” are the portion of shared services costs not allocated to segments.
+•Q2 Corporate Expenses on an Adjusted EBITDA basis were lower by 6% as reported and at constant currency primarily due to restructuring initiatives. Year-to-date, Corporate Expenses on an Adjusted EBITDA basis were lower by 13% as reported and at constant currency.
+Balance Sheet, Cash Flow, and Capital Allocation
+•Net Debt-to-EBITDA ratio (TTM) at quarter end was 2.8x compared to 2.0x in the year-ago period, reflecting higher net debt of $1,262 million vs. $804 million due to the June 1 acquisition of Emerald.
+•Refinancing: The Company has received lender commitments for a new $1.6 billion credit agreement to be closed in mid-December. The credit commitments consist of a five-year $1.1 billion revolving credit facility maturing in 2031, and a $500 million three-year Term Loan A maturing in 2029. Wiley intends to use borrowings under the new credit facilities to refinance its existing $1.6 billion credit agreement maturing in November 2027.
+•Cash from Operations and Free Cash Flow (YTD) were a use of $85 million and $117 million, respectively, compared to a use of $77 million and $108 million in the prior-year six-month period. Note, Wiley’s regular use of cash in the first half of the fiscal year is driven by the timing of cash collections for annual journal renewals, which are concentrated in Q3 and Q4. Capex was $32 million compared to $31 million in the prior year period.
+•Returns to Shareholders: Wiley returned $33 million in Q2, including $15 million repurchases and $18 million dividends, and $66 million in the six months, including $36 million in dividends and $30 million in share repurchases. This compared to $73 million in the prior-year 6 month period. In June 2026, Wiley raised its dividend for the 33rd consecutive year.
+Fiscal 2027 Outlook
+Wiley is reaffirming its full year outlook based on key leading indicators across publishing and AI and data analytics:
+Metric | Fiscal 2025 | Fiscal 2026 | Fiscal 2027 Outlook
+Organic Revenue Growth* | Low-to-mid single digit growth (Research: mid-single digit growth)
+Adjusted EBITDA Margin | 24.0% | 26.2% | 26.5% to 27.5%
+Adjusted EPS | $3.64 | $4.19 | $4.60 to $5.05
+Free Cash Flow | $126M | $195M | $205M
+*Organic Revenue Growth” excludes the 11 month contribution of the Emerald acquisition and currency movements. All other metrics include the addition of Emerald.
+Earnings Conference Call
+Scheduled for today, December 8, 2026 at 10:00 am (ET). Access webcast at Investor Relations at investors.wiley.com, or directly at http://events.q4inc.com/attendee/503561402. North American callers, please dial (833) 461-5787 and enter the meeting ID: 503 561 402. International callers, please dial (585) 542-9983 and enter the meeting ID: 503 561 402.
+About Wiley
+Wiley (NYSE: WLY) is a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation, and learning. With more than 200 years at the center of the scholarly ecosystem, Wiley combines trusted publishing heritage with AI-powered platforms to transform how knowledge is discovered, accessed, and applied. From individual researchers and students to Fortune 500 R&D teams, Wiley enables the transformation of scientific breakthroughs into real-world impact. From knowledge to impact—Wiley is redefining what's possible in science and learning. Visit us at Wiley.com and Investors.Wiley.com. Follow us on Facebook, X, LinkedIn and Instagram
+Non-GAAP Financial Measures
+Wiley provides non-GAAP financial measures and performance results such as “Adjusted EPS,” “Adjusted Operating Income,” “Adjusted EBITDA,” “Adjusted Income before Taxes,” “Adjusted Income Tax Provision,” “Adjusted Effective Income Tax Rate,” “Free Cash Flow less Product Development Spending,” “organic revenue,” and results on a Constant Currency basis to assess underlying business performance and trends. Management believes non-GAAP financial measures, which exclude the impact of restructuring charges and credits and certain other items, and the impact of divestitures and acquisitions provide a useful comparable basis to analyze operating results and earnings. See the reconciliations of non-GAAP financial measures and explanations of the uses of non-GAAP measures in the supplementary information. We have not provided our 2027 outlook for the most directly comparable U.S. GAAP financial measures, as they are not available without unreasonable effort due to the high variability, complexity, and low visibility with respect to certain items, including restructuring charges and credits, acquisition and integration related costs, gains and losses on foreign currency, and other gains and losses. These items are uncertain, depend on various factors, and could be material to our consolidated results computed in accordance with U.S. GAAP.
+Forward-Looking Statements
+This release contains certain forward-looking statements concerning the Company's operations, performance, and financial condition. Reliance should not be placed on forward-looking statements, as actual results may differ materially from those in any forward-looking statements. Any such forward-looking statements are based upon a number of assumptions and estimates that are inherently subject to uncertainties and contingencies, many of which are beyond the control of the Company and are subject to change based on many important factors. Such factors include, but are not limited to: (i) the level of investment in new technologies and products; (ii) subscriber renewal rates for the Company's journals; (iii) the financial stability and liquidity of journal subscription agents; (iv) the consolidation of book wholesalers and retail accounts; (v) the market position and financial stability of key online retailers; (vi) the seasonal nature of the Company's educational business and the impact of the used book market; (vii) worldwide economic and political conditions; (viii) the Company's ability to protect its copyrights and other intellectual property worldwide (ix) the ability of the Company to successfully integrate acquired operations and realize expected synergies and opportunities; (x) the ability to realize operating savings over time and in fiscal year 2027 in connection with our multiyear Global Restructuring Program and completed dispositions; (xi) cyber risk and the failure to maintain the integrity of our operational or security systems or infrastructure, or those of third parties with which we do business; (xii) as a result of acquisitions, we have and may record a significant amount of goodwill and other identifiable intangible assets and we may never realize the full carrying value of these assets; and (xiii) other factors detailed from time to time in the Company's filings with the Securities and Exchange Commission. The Company undertakes no obligation to update or revise forward-looking statements to reflect subsequent events.
+Category: Corporate News/ Earnings Releases
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2)
+CONDENSED CONSOLIDATED STATEMENTS OF NET INCOME
+(in USD thousands, except per share information)
+(unaudited)
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Revenue, net | $ | 457,495 | $ | 421,751 | $ | 843,856 | $ | 818,551
+Costs and expenses:
+Cost of sales | 115,746 | 104,388 | 216,617 | 213,647
+Operating and administrative expenses | 238,265 | 225,087 | 476,799 | 465,417
+Acquisition and integration related costs(3) | 1,544 | — | 12,583 | —
+Restructuring and related charges | 7,767 | 6,032 | 24,292 | 9,070
+Amortization of intangible assets | 17,362 | 13,248 | 33,817 | 26,458
+Total costs and expenses | 380,684 | 348,755 | 764,108 | 714,592
+Operating income | 76,811 | 72,996 | 79,748 | 103,959
+As a % of revenue | 16.8 | % | 17.3 | % | 9.5 | % | 12.7 | %
+Interest expense | (17,907) | (11,670) | (31,833) | (22,712)
+Net foreign exchange transaction (losses) gains | (16) | 956 | (413) | (15)
+Net (loss) gain on sale of businesses and assets | (159) | (2,309) | 954 | (3,425)
+Other expense, net | (1,434) | (1,963) | (3,738) | (2,090)
+Income before taxes | 57,295 | 58,010 | 44,718 | 75,717
+Provision for income taxes | 16,416 | 13,119 | 15,566 | 19,126
+Effective tax rate | 28.7 | % | 22.6 | % | 34.8 | % | 25.3 | %
+Net income | $ | 40,879 | $ | 44,891 | $ | 29,152 | $ | 56,591
+As a % of revenue | 8.9 | % | 10.6 | % | 3.5 | % | 6.9 | %
+Earnings per share
+Basic | $ | 0.81 | $ | 0.85 | $ | 0.58 | $ | 1.06
+Diluted | $ | 0.80 | $ | 0.84 | $ | 0.57 | $ | 1.05
+Weighted average number of common shares outstanding
+Basic | 50,587 | 53,089 | 50,669 | 53,233
+Diluted | 51,245 | 53,515 | 51,356 | 53,735
+Notes:
+(1) The supplementary information included in this press release for the three and six months ended October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+(3) In connection with the acquisition of Emerald Publishing on June 1, 2026, we incurred acquisition and integration related costs that are expensed when incurred. Acquisition-related costs consist of advisory, legal, consulting, and due diligence fees directly related to evaluating, negotiating, and completing the transaction. Integration-related costs consist of costs incurred to combine, migrate, or consolidate systems, operations, facilities, and processes between Wiley and Emerald Publishing, and severance related charges.
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2)
+RECONCILIATION OF US GAAP MEASURES to NON-GAAP MEASURES
+(in USD thousands, except per share information)
+(unaudited)
+Reconciliation of US GAAP Earnings per Share to Non-GAAP Adjusted EPS
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+US GAAP Earnings Per Share - Diluted | $ | 0.80 | $ | 0.84 | $ | 0.57 | $ | 1.05
+Adjustments:
+Acquisition and integration related costs | 0.03 | — | 0.22 | —
+Restructuring and related charges | 0.11 | 0.09 | 0.37 | 0.14
+Foreign exchange gains on intercompany transactions | (0.01) | (0.02) | (0.01) | (0.01)
+Amortization of acquired intangible assets | 0.26 | 0.22 | 0.49 | 0.42
+Net loss (gain) on sale of businesses and assets | — | 0.04 | (0.01) | 0.06
+Income tax adjustments | — | (0.07) | — | (0.07)
+Non-GAAP Adjusted Earnings Per Share - Diluted | $ | 1.19 | $ | 1.10 | $ | 1.63 | $ | 1.59
+Reconciliation of US GAAP Income Before Taxes to Non-GAAP Adjusted Income Before Taxes
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+US GAAP Income Before Taxes | $ | 57,295 | $ | 58,010 | $ | 44,718 | $ | 75,717
+Pretax Impact of Adjustments:
+Acquisition and integration related costs | 1,544 | — | 12,583 | —
+Restructuring and related charges | 7,767 | 6,032 | 24,292 | 9,070
+Foreign exchange gains on intercompany transactions | (940) | (1,111) | (924) | (1,550)
+Amortization of acquired intangible assets | 17,362 | 13,248 | 33,817 | 26,458
+Net loss (gain) on sale of businesses and assets | 159 | 2,309 | (954) | 3,425
+Legal settlement | — | 108 | — | 108
+Non-GAAP Adjusted Income Before Taxes | $ | 83,187 | $ | 78,596 | $ | 113,532 | $ | 113,228
+Reconciliation of US GAAP Income Tax Provision to Non-GAAP Adjusted Income Tax Provision, including our US GAAP Effective Tax Rate and our Non-GAAP Adjusted Effective Tax Rate
+US GAAP Income Tax Provision | $ | 16,416 | $ | 13,119 | $ | 15,566 | $ | 19,126
+Income Tax Impact of Adjustments(3)
+Acquisition and integration related costs | 114 | — | 1,050 | —
+Restructuring and related charges | 1,920 | 1,271 | 5,232 | 1,790
+Foreign exchange gains on intercompany transactions | (512) | (217) | (502) | (967)
+Amortization of acquired intangible assets | 4,386 | 2,133 | 8,713 | 4,126
+Net loss (gain) on sale of businesses and assets | 28 | — | (232) | 54
+Income Tax Adjustments
+Impact of valuation allowance on the US GAAP effective tax rate | — | (212) | — | 29
+Impact of change in Germany statutory tax rate on deferred tax balances | — | 3,869 | — | 3,869
+Non-GAAP Adjusted Income Tax Provision | $ | 22,352 | $ | 19,963 | $ | 29,827 | $ | 28,027
+US GAAP Effective Tax Rate | 28.7 | % | 22.6 | % | 34.8 | % | 25.3 | %
+Non-GAAP Adjusted Effective Tax Rate | 26.9 | % | 25.4 | % | 26.3 | % | 24.8 | %
+Notes:
+(1) See Explanation of Usage of Non-GAAP Performance Measures included in this supplementary information for additional details on the reasons why management believes presentation of each non-GAAP performance measure provides useful information to investors. The supplementary information included in this press release for the three and six months ended October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+(3) For the three months ended October 31, 2026, the tax impact was $1.6 million of current taxes and $4.4 million of deferred taxes. For the six months ended October 31, 2026, the tax impact was $5.5 million of current taxes and $8.7 million of deferred taxes. For the three and six months ended October 31, 2025, substantially all of the tax impact was from deferred taxes.
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2)
+RECONCILIATION OF US GAAP NET INCOME TO NON-GAAP EBITDA AND ADJUSTED EBITDA
+(in USD thousands)
+(unaudited)
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Net Income | $ | 40,879 | $ | 44,891 | $ | 29,152 | $ | 56,591
+Interest expense | 17,907 | 11,670 | 31,833 | 22,712
+Provision for income taxes | 16,416 | 13,119 | 15,566 | 19,126
+Depreciation and amortization | 37,494 | 35,929 | 74,815 | 72,375
+Non-GAAP EBITDA | 112,696 | 105,609 | 151,366 | 170,804
+Acquisition and integration related costs | 1,544 | — | 12,583 | —
+Restructuring and related charges | 7,767 | 6,032 | 24,292 | 9,070
+Net foreign exchange transaction losses (gains) | 16 | (956) | 413 | 15
+Net loss (gain) on sale of businesses and assets | 159 | 2,309 | (954) | 3,425
+Other expense, net | 1,434 | 1,963 | 3,738 | 2,090
+Legal settlement | — | 108 | — | 108
+Non-GAAP Adjusted EBITDA | $ | 123,616 | $ | 115,065 | $ | 191,438 | $ | 185,512
+Adjusted EBITDA Margin | 27.0 | % | 27.3 | % | 22.7 | % | 22.7 | %
+Notes:
+(1) See Explanation of Usage of Non-GAAP Performance Measures included in this supplementary information for additional details on the reasons why management believes presentation of each non-GAAP performance measure provides useful information to investors. The supplementary information included in this press release for the three and six months ended October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2) (3)
+SEGMENT RESULTS
+(in USD thousands)
+(unaudited)
+% Change
+Three Months Ended October 31, | Favorable (Unfavorable)
+2026 | 2025 | Reported | Constant Currency
+Research:
+Revenue, net
+Research Publishing | $ | 278,415 | $ | 241,382 | 15 | % | 16 | %
+Research Solutions | 44,389 | 37,132 | 20 | % | 20 | %
+Total Revenue, net | $ | 322,804 | $ | 278,514 | 16 | % | 16 | %
+Non-GAAP Adjusted Operating Income | $ | 77,482 | $ | 69,961 | 11 | % | 12 | %
+Depreciation and amortization | 26,932 | 23,319 | -15 | % | -16 | %
+Non-GAAP Adjusted EBITDA | $ | 104,414 | $ | 93,280 | 12 | % | 13 | %
+Adjusted EBITDA margin | 32.3 | % | 33.5 | %
+Learning:
+Revenue, net
+Academic | $ | 82,496 | $ | 87,030 | -5 | % | -6 | %
+Professional | 52,195 | 56,207 | -7 | % | -8 | %
+Total Revenue, net | $ | 134,691 | $ | 143,237 | -6 | % | -6 | %
+Non-GAAP Adjusted Operating Income | $ | 44,081 | $ | 46,755 | -6 | % | -6 | %
+Depreciation and amortization | 8,770 | 10,680 | 18 | % | 18 | %
+Non-GAAP Adjusted EBITDA | $ | 52,851 | $ | 57,435 | -8 | % | -8 | %
+Adjusted EBITDA margin | 39.2 | % | 40.1 | %
+Corporate Expenses:
+Non-GAAP Adjusted Corporate Expenses | $ | (35,441) | $ | (37,580) | 6 | % | 6 | %
+Depreciation and amortization | 1,792 | 1,930 | 7 | % | 7 | %
+Non-GAAP Adjusted EBITDA | $ | (33,649) | $ | (35,650) | 6 | % | 6 | %
+Consolidated Results:
+Revenue, net | $ | 457,495 | $ | 421,751 | 8 | % | 9 | %
+Operating Income | $ | 76,811 | $ | 72,996 | 5 | % | 6 | %
+Adjustments:
+Acquisition and integration related costs | 1,544 | — | # | #
+Restructuring and related charges | 7,767 | 6,032 | 29 | % | 29 | %
+Legal settlement | — | 108 | # | #
+Non-GAAP Adjusted Operating Income | $ | 86,122 | $ | 79,136 | 9 | % | 9 | %
+Adjusted Operating Income margin | 18.8 | % | 18.8 | %
+Depreciation and amortization | 37,494 | 35,929 | -4 | % | -4 | %
+Non-GAAP Adjusted EBITDA | $ | 123,616 | $ | 115,065 | 7 | % | 8 | %
+Adjusted EBITDA margin | 27.0 | % | 27.3 | %
+Notes:
+(1) The supplementary information included in this press release for the three and six months ended October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+(3) See Explanation of Usage of Non-GAAP Performance Measures included in this supplementary information for additional details on the reasons why management believes presentation of each non-GAAP performance measure provides useful information to investors.
+# Variance greater than 100%
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2) (3)
+SEGMENT RESULTS
+(in USD thousands)
+(unaudited)
+% Change
+Six Months Ended October 31, | Favorable (Unfavorable)
+2026 | 2025 | Reported | Constant Currency
+Research:
+Revenue, net
+Research Publishing | $ | 537,301 | $ | 473,209 | 14 | % | 14 | %
+Research Solutions | 78,993 | 86,997 | -9 | % | -9 | %
+Total Revenue, net | $ | 616,294 | $ | 560,206 | 10 | % | 10 | %
+Non-GAAP Adjusted Operating Income | $ | 138,459 | $ | 126,209 | 10 | % | 10 | %
+Depreciation and amortization | 52,851 | 46,704 | -13 | % | -13 | %
+Non-GAAP Adjusted EBITDA | $ | 191,310 | $ | 172,913 | 11 | % | 11 | %
+Adjusted EBITDA margin | 31.0 | % | 30.9 | %
+Learning:
+Revenue, net
+Academic | $ | 127,237 | $ | 142,502 | -11 | % | -11 | %
+Professional | 100,325 | 115,843 | -13 | % | -14 | %
+Total Revenue, net | $ | 227,562 | $ | 258,345 | -12 | % | -12 | %
+Non-GAAP Adjusted Operating Income | $ | 48,975 | $ | 68,410 | -28 | % | -29 | %
+Depreciation and amortization | 17,906 | 20,524 | 13 | % | 13 | %
+Non-GAAP Adjusted EBITDA | $ | 66,881 | $ | 88,934 | -25 | % | -25 | %
+Adjusted EBITDA margin | 29.4 | % | 34.4 | %
+Corporate Expenses:
+Non-GAAP Adjusted Corporate Expenses | $ | (70,407) | $ | (81,482) | 14 | % | 14 | %
+Depreciation and amortization | 3,654 | 5,147 | 29 | % | 29 | %
+Non-GAAP Adjusted EBITDA | $ | (66,753) | $ | (76,335) | 13 | % | 13 | %
+Consolidated Results:
+Revenue, net | $ | 843,856 | $ | 818,551 | 3 | % | 3 | %
+Operating Income | $ | 79,748 | $ | 103,959 | -23 | % | -23 | %
+Adjustments:
+Acquisition and integration related costs | 12,583 | — | # | #
+Accelerated amortization of an intangible asset | 404 | — | # | #
+Restructuring and related charges | 24,292 | 9,070 | # | #
+Legal settlement | — | 108 | # | #
+Non-GAAP Adjusted Operating Income | $ | 117,027 | $ | 113,137 | 3 | % | 4 | %
+Adjusted Operating Income margin | 13.9 | % | 13.8 | %
+Depreciation and amortization | 74,411 | 72,375 | -3 | % | -3 | %
+Non-GAAP Adjusted EBITDA | $ | 191,438 | $ | 185,512 | 3 | % | 3 | %
+Adjusted EBITDA margin | 22.7 | % | 22.7 | %
+# Variance greater than 100%
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2)
+CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL POSITION
+(in USD thousands)
+(unaudited)
+October 31, 2026 | April 30, 2026
+Assets:
+Current assets
+Cash and cash equivalents | $ | 100,974 | $ | 75,622
+Accounts receivable, net | 243,974 | 244,164
+Inventories, net | 19,681 | 19,265
+Prepaid expenses and other current assets | 97,774 | 80,614
+Total current assets | 462,403 | 419,665
+Technology, property and equipment, net | 128,846 | 136,260
+Intangible assets, net | 832,152 | 578,959
+Goodwill | 1,387,332 | 1,132,392
+Operating lease right-of-use assets | 66,095 | 57,128
+Other non-current assets | 248,897 | 267,414
+Total assets | $ | 3,125,725 | $ | 2,591,818
+Liabilities and shareholders' equity:
+Current liabilities
+Accounts payable | $ | 46,767 | $ | 67,199
+Accrued royalties | 127,484 | 97,791
+Short-term portion of long-term debt | 15,000 | 12,500
+Contract liabilities | 239,589 | 451,423
+Accrued employment costs | 57,363 | 71,068
+Short-term portion of operating lease liabilities | 15,805 | 15,954
+Other accrued liabilities | 92,709 | 63,012
+Total current liabilities | 594,717 | 778,947
+Long-term debt | 1,348,225 | 670,897
+Accrued pension liability | 57,562 | 59,527
+Deferred income tax liabilities | 161,580 | 98,972
+Operating lease liabilities | 76,635 | 69,544
+Other long-term liabilities | 79,256 | 65,689
+Total liabilities | 2,317,975 | 1,743,576
+Shareholders' equity | 807,750 | 848,242
+Total liabilities and shareholders' equity | $ | 3,125,725 | $ | 2,591,818
+Notes:
+(1) The supplementary information included in this press release for October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+JOHN WILEY & SONS, INC.
+SUPPLEMENTARY INFORMATION (1) (2)
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(in USD thousands)
+(unaudited)
+Six Months Ended October 31,
+2026 | 2025
+Operating activities:
+Net income | $ | 29,152 | $ | 56,591
+Net (gain) loss on sale of businesses and assets | (954) | 3,425
+Amortization of intangible assets | 33,817 | 26,458
+Amortization of product development assets | 7,323 | 7,663
+Depreciation and amortization of technology, property, and equipment | 33,675 | 38,254
+Other noncash charges | 72,129 | 40,325
+Net change in operating assets and liabilities | (260,577) | (249,221)
+Net cash used in operating activities | (85,435) | (76,505)
+Investing activities:
+Additions to technology, property, and equipment | (24,779) | (25,125)
+Product development spending | (7,148) | (6,296)
+Businesses acquired in purchase transactions, net of cash acquired | (448,374) | —
+Net cash (transferred) proceeds related to the sale of businesses and assets | (27) | 114,132
+Acquisitions of publication rights and other | (3,151) | (10,273)
+Net cash (used in) provided by investing activities | (483,479) | 72,438
+Financing activities:
+Net debt borrowings | 685,120 | 75,501
+Cash dividends | (36,233) | (37,772)
+Purchases of treasury shares | (31,193) | (35,085)
+Other | (21,352) | (15,617)
+Net cash provided by (used in) financing activities | 596,342 | (12,973)
+Effects of exchange rate changes on cash, cash equivalents and restricted cash | (2,076) | (1,438)
+Change in cash, cash equivalents and restricted cash for period | 25,352 | (18,478)
+Cash, cash equivalents and restricted cash - beginning | 75,672 | 85,932
+Cash, cash equivalents and restricted cash - ending | $ | 101,024 | $ | 67,454
+CALCULATION OF NON-GAAP FREE CASH FLOW LESS PRODUCT DEVELOPMENT SPENDING (3)
+Six Months Ended October 31,
+2026 | 2025
+Net cash used in operating activities | $ | (85,435) | $ | (76,505)
+Less: Additions to technology, property, and equipment | (24,779) | (25,125)
+Less: Product development spending | (7,148) | (6,296)
+Free cash flow less product development spending | $ | (117,362) | $ | (107,926)
+Notes:
+(1) The supplementary information included in this press release for the six months ended October 31, 2026 is preliminary and subject to change prior to the filing of our upcoming Quarterly Report on Form 10-Q with the Securities and Exchange Commission.
+(2) All amounts are approximate due to rounding.
+(3) See Explanation of Usage of Non-GAAP Performance Measures included in this supplementary information for additional details on the reasons why management believes presentation of each non-GAAP performance measure provides useful information to investors.
+JOHN WILEY & SONS, INC.
+EXPLANATION OF USAGE OF NON-GAAP PERFORMANCE MEASURES
+In this earnings release and supplemental information, management may present the following non-GAAP performance measures:
+•Adjusted Earnings Per Share (Adjusted EPS);
+•Free Cash Flow less Product Development Spending;
+•Adjusted Operating Income and margin;
+•Adjusted Income Before Taxes;
+•Adjusted Income Tax Provision;
+•Adjusted Effective Tax Rate;
+•EBITDA, Adjusted EBITDA and margin;
+•Organic revenue and growth; and
+•Results on a constant currency basis.
+Management uses these non-GAAP performance measures as supplemental indicators of our operating performance and financial position as well as for internal reporting and forecasting purposes, when publicly providing our outlook, to evaluate our performance and calculate incentive compensation.
+We present these non-GAAP performance measures in addition to US GAAP financial results because we believe that these non-GAAP performance measures provide useful information to certain investors and financial analysts for operational trends and comparisons over time. The use of these non-GAAP performance measures may also provide a consistent basis to evaluate operating profitability and performance trends by excluding items that we do not consider to be controllable activities for this purpose.
+The performance metric used by our chief operating decision maker to evaluate performance of our reportable segments is Adjusted Operating Income. We present both Adjusted Operating Income and Adjusted EBITDA for each of our reportable segments as we believe Adjusted EBITDA provides additional useful information to certain investors and financial analysts for operational trends and comparisons over time. It removes the impact of depreciation and amortization expense, as well as presents a consistent basis to evaluate operating profitability and compare our financial performance to that of our peer companies and competitors.
+For example:
+•Adjusted EPS, Adjusted Operating Income and margin, Adjusted Income Before Taxes, Adjusted Income Tax Provision, Adjusted Effective Tax Rate, EBITDA, Adjusted EBITDA and margin, and Organic revenue (excluding acquisitions) and growth provide a more comparable basis to analyze operating results and earnings and are measures commonly used by shareholders to measure our performance.
+•Free Cash Flow less Product Development Spending helps assess our ability, over the long term, to create value for our shareholders as it represents cash available to repay debt, pay common stock dividends, and fund share repurchases and acquisitions.
+•Results on a constant currency basis remove distortion from the effects of foreign currency movements to provide better comparability of our business trends from period to period. We measure our performance excluding the impact of foreign currency (or at constant currency), which means that we apply the same foreign currency exchange rates for the current and equivalent prior period.
+In addition, we have historically provided these or similar non-GAAP performance measures and understand that some investors and financial analysts find this information helpful in analyzing our operating margins and net income, and in comparing our financial performance to that of our peer companies and competitors. Based on interactions with investors, we also believe that our non-GAAP performance measures are regarded as useful to our investors as supplemental to our US GAAP financial results, and that there is no confusion regarding the adjustments or our operating performance to our investors due to the comprehensive nature of our disclosures.
+We have not provided our 2027 outlook for the most directly comparable US GAAP financial measures, as they are not available without unreasonable effort due to the high variability, complexity, and low visibility with respect to certain items, including restructuring charges and credits, acquisition and integration related costs, gains and losses on foreign currency, and other gains and losses. These items are uncertain, depend on various factors, and could be material to our consolidated results computed in accordance with US GAAP.
+Non-GAAP performance measures do not have standardized meanings prescribed by US GAAP and therefore may not be comparable to the calculation of similar measures used by other companies and should not be viewed as alternatives to measures of financial results under US GAAP. The adjusted metrics have limitations as analytical tools, and should not be considered in isolation from, or as a substitute for, US GAAP information. It does not purport to represent any similarly titled US GAAP information and is not an indicator of our performance under US GAAP. Non-GAAP financial metrics that we present may not be comparable with similarly titled measures used by others. Investors are cautioned against placing undue reliance on these non-GAAP measures.

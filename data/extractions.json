@@ -2552,5 +2552,118 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:07:29+08:00"
+  },
+  {
+    "cik": "107140",
+    "company": "JOHN WILEY & SONS, INC.",
+    "accession": "0001628280-26-077832",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 457.495,
+        "unit": "USD millions",
+        "quote": "Revenue, net | $ | 457,495"
+      },
+      "operating_income": {
+        "value": 76.811,
+        "unit": "USD millions",
+        "quote": "Operating income | 76,811"
+      },
+      "net_income": {
+        "value": 40.879,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 40,879"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80"
+      }
+    },
+    "guidance": {
+      "text": "Wiley reaffirms its fiscal 2027 outlook of low-to-mid single digit organic revenue growth, with mid-single digit growth in Research.",
+      "quote": "Organic Revenue Growth* | Low-to-mid single digit growth (Research: mid-single digit growth)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Research keeps growing, with more researchers choosing Wiley and more institutions renewing.",
+        "quote": "Research continues to grow on multiple fronts, with more researchers choosing Wiley and more institutions renewing a portfolio they consider essential."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says Wiley signed its first AI model training agreement in financial services and its largest Clinical Outcome Assessment deal.",
+        "quote": "We signed our first model training agreement in financial services, and, in healthcare and life sciences, our largest Clinical Outcome Assessment deal to date."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says Wiley is investing in growth while keeping a capital-light model and driving multi-year margin expansion.",
+        "quote": "We are investing in our compounding growth engines, including new intelligent platforms for corporate and academic audiences launching in 2027, while maintaining a capital-light model, driving multi-year margin expansion, and allocating capital with discipline."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company reaffirms its full-year outlook, citing leading indicators in publishing and AI.",
+        "quote": "Wiley is reaffirming its full year outlook based on key leading indicators across publishing and AI and data analytics"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says demand for trusted science has never been greater and stresses growth in Research and AI; the full-year outlook is reaffirmed."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/107140-0001628280-26-077832.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/0001628280-26-077832-index.htm",
+    "saved_at": "2026-12-10T06:07:39+08:00"
+  },
+  {
+    "cik": "863894",
+    "company": "VERU INC.",
+    "accession": "0001437749-26-039143",
+    "release_date": "2026-12-08",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the Phase 2b PLATEAU study was over-enrolled, with 239 patients against a target 39 lower.",
+        "quote": "We expeditiously over enrolled our Phase 2b PLATEAU clinical study, exceeding our targeted enrollment by 39 patients to a total of 239 patients."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says interim PLATEAU results are on track for calendar Q1 2027 and final topline data for calendar Q4 2027.",
+        "quote": "we are on track to report the Phase 2b PLATEAU clinical study interim analysis results in the first quarter of calendar year 2027, with final topline clinical data expected in the fourth quarter of calendar year 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says full-year research and development expenses fell to $12.9 million from $15.6 million.",
+        "quote": "Research and development expenses decreased to $12.9 million from $15.6 million"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes significant progress, a study on track and encouraging preclinical data for sabizabulin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/863894-0001437749-26-039143.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
+    "saved_at": "2026-12-10T06:07:39+08:00"
   }
 ]
