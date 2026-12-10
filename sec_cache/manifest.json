@@ -1,118 +1,118 @@
 {
-  "fetched_at": "2026-12-09T14:06:07+08:00",
+  "fetched_at": "2026-12-10T17:27:08+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-08",
-    "end": "2026-12-09",
+    "start": "2026-12-09",
+    "end": "2026-12-10",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 19,
+  "requests": 22,
+  "answered": 21,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-09",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 637 ms"
+      "detail": "HTTP 200, 16 KB in 108 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 104 ms"
+      "detail": "HTTP 200, 148 KB in 64 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 98 ms"
+      "detail": "HTTP 200, 156 KB in 1079 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 83 ms"
+      "detail": "HTTP 200, 153 KB in 56 ms"
     },
     {
-      "name": "JOHN WILEY & SONS, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/index.json",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 461 ms"
+      "detail": "HTTP 200, 1 KB in 106 ms"
     },
     {
-      "name": "JOHN WILEY & SONS, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 488 KB in 109 ms"
+      "detail": "HTTP 200, 10 KB in 100 ms"
     },
     {
-      "name": "VERU INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/index.json",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 337 ms"
+      "detail": "HTTP 200, 189 KB in 103 ms"
     },
     {
-      "name": "VERU INC. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
+      "name": "DLH Holdings Corp. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 92 ms"
+      "detail": "HTTP 200, 1 KB in 107 ms"
     },
     {
-      "name": "VERU INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm",
+      "name": "DLH Holdings Corp. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/0001628280-26-078197-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 147 KB in 77 ms"
+      "detail": "HTTP 200, 10 KB in 131 ms"
+    },
+    {
+      "name": "DLH Holdings Corp. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/earnrelfy26q4.htm",
+      "ok": true,
+      "detail": "HTTP 200, 264 KB in 109 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 136 ms"
+      "detail": "HTTP 200, 3,175 KB in 80 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 105 ms"
+      "detail": "HTTP 200, 4,447 KB in 208 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 131 ms"
+      "detail": "HTTP 200, 2,745 KB in 97 ms"
     },
     {
-      "name": "JOHN WILEY & SONS, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 3,442 KB in 286 ms"
+      "detail": "HTTP 200, 2,670 KB in 130 ms"
     },
     {
-      "name": "VERU INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000863894.json",
+      "name": "DLH Holdings Corp. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000785557.json",
       "ok": true,
-      "detail": "HTTP 200, 2,712 KB in 312 ms"
-    },
-    {
-      "name": "SHOE STATION GROUP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895447.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,465 KB in 202 ms"
+      "detail": "HTTP 200, 2,493 KB in 147 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 335 ms"
+      "detail": "HTTP 200, 5,121 KB in 142 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 106 ms"
+      "detail": "HTTP 200, 3,727 KB in 254 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,23 +124,36 @@
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 458 ms"
+      "detail": "HTTP 200, 2,660 KB in 144 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 142 ms"
+      "detail": "HTTP 200, 3,693 KB in 126 ms"
+    },
+    {
+      "name": "JOHN WILEY & SONS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,494 KB in 123 ms"
+    },
+    {
+      "name": "VERU INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000863894.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,752 KB in 146 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000055529.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000107140.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000785557.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000863894.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000895447.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -148,10 +161,11 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_107140_000162828026077832_ex991earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_107140_000162828026077832_index.json",
-    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_0001437749-26-039143-index.htm",
-    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_ex_1016689.htm",
-    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_index.json"
+    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_0000055529-26-000042-index.htm",
+    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_index.json",
+    "www.sec.gov_Archives_edgar_data_55529_000005552926000042_prfy27q2earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_785557_000162828026078197_0001628280-26-078197-index.htm",
+    "www.sec.gov_Archives_edgar_data_785557_000162828026078197_earnrelfy26q4.htm",
+    "www.sec.gov_Archives_edgar_data_785557_000162828026078197_index.json"
   ]
 }
