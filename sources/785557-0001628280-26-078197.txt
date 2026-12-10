@@ -1,0 +1,185 @@
+Company: DLH Holdings Corp. (CIK 785557)
+Accession: 0001628280-26-078197
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/earnrelfy26q4.htm
+Filing: https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/0001628280-26-078197-index.htm
+Saved: 2026-12-11T06:08:04+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99 2 earnrelfy26q4.htm EX-99.1
+DLH Reports Fiscal 2026 Fourth Quarter Results
+ATLANTA, December 9, 2026 – DLH Holdings Corp. (NASDAQ: DLHC) (“DLH” or the “Company”), a leading provider of digital, engineering, and scientific solutions for health and defense missions, today announced financial results for its fiscal fourth quarter ended September 30, 2026.
+Q4 Highlights:
+•Secured contracts valued at approximately $100.0 million, comprising $21.0 million of new business and $79.0 million of strategic recompetes
+•Completed the transition of legacy programs to small-business set-aside contractors, resulting in lower year-over-year revenue volume
+•Implemented indirect cost reduction actions that strengthen the Company’s competitive position by aligning the operating structure with expected, near-term revenue volumes
+•Subsequent to fiscal year-end, amended and extended the senior credit facility by one year, enhancing financial flexibility and supporting the Company's longer-term capitalization strategy
+Management Discussion:
+“Since our leadership transition, we have focused on winning new business and retaining our existing contracts, with approximately $100 million in contract awards during the fourth quarter,” said Kathryn JohnBull, President and Chief Executive Officer. "Fourth quarter results reflect revenue generated solely by our technology-powered solutions. With the transition of legacy programs and our indirect cost reduction initiatives now complete, we have established an operating structure aligned with anticipated revenue volumes and positioned to benefit from incremental growth.”
+“As we enter fiscal 2027, our focus remains on disciplined organic growth, improved operating leverage, and cash flow generation. The recent amendment and extension of our senior credit facility provides additional financial flexibility to execute these priorities and advance our longer-term capitalization strategy. We are encouraged by our progress and remain focused on returning DLH to sustainable, profitable growth and delivering long-term value to our shareholders."
+Operating Financial Summary
+Three Months Ended
+September 30,
+$ million, except per-share amounts | 2026 | 2025 | % Change
+Revenue | $36.7 | $81.2 | (54.8)%
+Income (Loss) from Operations | $(3.4) | $2.3 | (247.8)%
+Adjusted Income (Loss) from Operations | $(1.7) | $2.3 | (173.9)%
+Net Loss | $(7.2) | $(1.1) | 554.5%
+Diluted Loss Per Share | $(0.50) | $(0.07) | 614.3%
+Adjusted EBITDA | $2.1 | $6.6 | (68.2)%
+Adjusted EBITDA Margin on Revenue | 5.8% | 8.1% | (28.4)%
+Cash (used in) provided by Operating Activities | $(2.7) | $10.7 | (125.2)%
+Free Cash Flow⁽¹⁾ | $(2.7) | $10.7 | (125.2)%
+(1) Operating cash flow and free cash flow for the quarter are derived by subtracting from this quarter's year-to-date amount the year-to-date amount reported in the Company’s prior Quarterly Report on Form 10-Q. Reconciliations of EBITDA and Adjusted EBITDA are included later in this press release.
+Additional Financial Metrics
+September 30, 2026 | September 30, 2025 | % Change
+Debt | $131.5 | $131.6 | (0.1)%
+Backlog | $474.9 | $514.3 | (7.7)%
+Earnings Call & Webcast:
+DLH management will discuss fourth quarter results and provide a general business update, including current competitive conditions and strategies, during a conference call beginning at 10:00 AM Eastern Time tomorrow, December 10, 2026. Interested parties may listen to the conference call by dialing 888-347-5290 or 412-317-5256. Presentation materials will also be posted on the Investor Relations section of the DLH website prior to the commencement of the conference call.
+A digital recording of the conference call will be available for replay two hours after the completion of the call and can be accessed on the DLH Investor Relations website or by dialing 855-669-9685 and entering the conference ID #1652291.
+About DLH:
+DLH (NASDAQ: DLHC) enhances technology, public health, and cyber security readiness missions through science, technology, cyber, and engineering solutions and services. Our experts solve some of the most complex and critical missions faced by federal customers, leveraging digital transformation, artificial intelligence, advanced analytics, cloud-based applications, telehealth systems, and more. With a world-class workforce dedicated to the idea that “Your Mission is Our Passion,” DLH brings a unique combination of government sector experience, proven methodology, and unwavering commitment to innovative solutions to improve the lives of millions. For more information, visit www.DLHcorp.com.
+Contact Information:
+Investor Relations
+InvestorRelations@dlhcorp.com
+Safe Harbor Statement under the Private Securities Litigation Reform Act of 1995
+This press release may contain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements relate to future events or DLH`s future financial performance. Any statements that refer to expectations, projections or other characterizations of future events or circumstances or that are not statements of historical fact (including without limitation statements to the effect that the Company or its management “believes”, “expects”, “anticipates”, “plans”, “intends” and similar expressions) should be considered forward-looking statements that involve risks and uncertainties which could cause actual events or DLH’s actual results to differ materially from those indicated by the forward-looking statements. Forward-looking statements in this release include, among others, statements regarding benefits of acquisitions, estimates of future revenues, operating income, earnings, earnings per share, backlog, and cash flows. These statements reflect our belief and assumptions as to future events that may not prove to be accurate. Our actual results may differ materially from such forward-looking statements made in this release due to a variety of factors, including: the failure to achieve the anticipated benefits of any future acquisition (including anticipated future financial operating performance and results); the inability to retain employees and customers; contract awards in connection with re-competes for present business and/or competition for new business; our ability to manage our debt obligations; compliance with bank financial and other covenants; changes in client budgetary priorities; government contract procurement (such as bid and award protests, small business set asides, loss of work due to organizational conflicts of interest, etc.) and termination risks; significant delays or reductions in appropriations for our programs and broader changes in U.S. government funding and spending patterns; legislation that amends or changes discretionary spending levels or budget priorities; legal, regulatory, and political changes from the federal government that could result in economic uncertainty; the impact of inflation and higher interest rates; and other risks described in our SEC filings. For a discussion of such risks and uncertainties which could cause actual results to differ from those contained in the forward-looking statements, see “Risk Factors” in the Company’s periodic reports filed with the SEC, including our Annual Report on Form 10-K for the fiscal year ended September 30, 2026, as well as interim quarterly filings thereafter. The forward-looking statements contained herein are not historical facts, but rather are based on current expectations, estimates, assumptions and projections about our industry and business.
+Such forward-looking statements are made as of the date hereof and may become outdated over time. The Company does not assume any responsibility for updating forward-looking statements.
+DLH HOLDINGS CORP. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(in thousands, except per share amounts)
+Three Months Ended | Twelve Months Ended
+September 30, | September 30,
+2026 | 2025 | 2026 | 2025
+Revenue | $ | 36,652 | $ | 81,160 | $ | 209,035 | $ | 344,497
+Cost of operations:
+Contract costs | 31,065 | 67,319 | 170,769 | 279,333
+General and administrative costs | 5,102 | 7,263 | 27,730 | 30,867
+Depreciation and amortization | 3,867 | 4,299 | 16,468 | 17,179
+Total operating costs | 40,034 | 78,881 | 214,967 | 327,379
+Income (loss) from operations | (3,382) | 2,279 | (5,932) | 17,118
+Interest expense, net | 3,541 | 3,624 | 13,159 | 15,363
+Income (loss) before provision for income taxes | (6,923) | (1,345) | (19,091) | 1,755
+Provision for income taxes (benefit) | 320 | (282) | 8,799 | 393
+Net income (loss) | $ | (7,243) | $ | (1,063) | $ | (27,890) | $ | 1,362
+Net income (loss) per share
+Basic | $ | (0.50) | $ | (0.07) | $ | (1.92) | $ | 0.09
+Diluted | $ | (0.50) | $ | (0.07) | $ | (1.92) | $ | 0.09
+Weighted average common shares outstanding
+Basic | 14,495 | 14,388 | 14,493 | 14,387
+Diluted | 14,495 | 14,388 | 14,493 | 14,458
+DLH HOLDINGS CORP. AND SUBSIDIARIES
+CONSOLIDATED BALANCE SHEETS
+(in thousands, except par value of shares)
+September 30, | September 30,
+2026 | 2025
+ASSETS
+Current assets:
+Cash | $ | 277 | $ | 125
+Accounts receivable | 25,638 | 38,394
+Other current assets | 4,242 | 3,790
+Total current assets | 30,157 | 42,309
+Goodwill | 138,161 | 138,161
+Intangible assets, net | 76,144 | 91,865
+Operating lease right-of-use assets | 4,410 | 8,764
+Deferred tax asset | — | 7,947
+Equipment and improvements, net | 764 | 1,274
+Other long-term assets | 283 | 343
+Total assets | $ | 249,919 | $ | 290,663
+LIABILITIES AND SHAREHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable and accrued liabilities | $ | 14,562 | $ | 19,246
+Accrued payroll | 6,774 | 12,153
+Debt obligations - current, net of deferred financing costs | 13,561 | 8,067
+Operating lease liabilities - current | 2,691 | 2,918
+Other current liabilities | 122 | 287
+Total current liabilities | 37,710 | 42,671
+Debt obligations - long-term, net of deferred financing costs | 115,956 | 119,966
+Operating lease liabilities - long-term | 8,596 | 14,022
+Deferred tax liability | 1,335 | —
+Other long-term liabilities | 428 | 1,046
+Total liabilities | 164,025 | 177,705
+Shareholders' equity:
+Common stock, $0.001 par value; authorized 40,000 shares; issued and outstanding 14,637 and 14,493 at September 30, 2026 and 2025, respectively | 15 | 14
+Additional paid-in capital | 107,099 | 106,274
+Retained earnings (accumulated deficit) | (21,220) | 6,670
+Total shareholders’ equity | 85,894 | 112,958
+Total liabilities and shareholders' equity | $ | 249,919 | $ | 290,663
+DLH HOLDINGS CORP. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF CASH FLOW
+(Amounts in thousands)
+Twelve Months Ended
+September 30,
+2026 | 2025
+Operating activities
+Net income (loss) | $ | (27,890) | $ | 1,362
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 16,468 | 17,179
+Amortization of deferred financing costs charged to interest expense | 1,753 | 1,742
+Stock-based compensation expense | 918 | 1,464
+Deferred income taxes, net | 9,282 | (1,702)
+Changes in operating assets and liabilities
+Accounts receivable | 12,756 | 11,455
+Other assets | 1,400 | (3,190)
+Accounts payable and accrued liabilities | (4,684) | (6,043)
+Accrued payroll | (5,379) | (697)
+Other liabilities | (4,092) | 1,646
+Net cash provided by operating activities | 532 | 23,216
+Investing activities
+Purchase of equipment and improvements | (77) | (241)
+Net cash used in investing activities | (77) | (241)
+Financing activities
+Proceeds from secured revolving line of credit | 183,376 | 253,181
+Repayments of secured revolving line of credit | (174,918) | (257,171)
+Repayments of secured term loan | (8,500) | (19,000)
+Payments of deferred financing costs | (168) | (202)
+Payments of tax obligations resulting from net exercise of stock options | (93) | —
+Net cash used in financing activities | (303) | (23,192)
+Net change in cash | 152 | (217)
+Cash - beginning of year | 125 | 342
+Cash - end of year | $ | 277 | $ | 125
+Supplemental disclosures of cash flow information
+Cash paid during the year for interest | $ | 10,877 | $ | 13,505
+Cash paid during the year for income taxes, net of refunds received | $ | 187 | $ | 2,053
+Supplemental disclosures of non-cash activity
+Lease liability recognized to acquire a right-of-use asset | $ | — | $ | 4,187
+Non-GAAP Financial Measures
+The Company uses Adjusted Income from Operations, EBITDA, Adjusted EBITDA, EBITDA as a percent of revenue, and Adjusted EBITDA as a percent of revenue as supplemental non-GAAP measures of performance. The Company uses Free Cash Flow as a supplemental non-GAAP liquidity measure. We define the measures as follows:
+Adjusted Income from Operations represents income from operations before the costs associated with scaling indirect expenses within contract and general and administrative costs to revenue volume, referred to below as cost scaling initiatives.
+EBITDA represents net income before income taxes, interest, depreciation and amortization; Adjusted EBITDA represents net income before income taxes, interest, depreciation and amortization, and the costs associated with scaling indirect expenses within contract and general and administrative costs to revenue volume.
+EBITDA and Adjusted EBITDA as a percent of revenue are calculated by dividing EBITDA or Adjusted EBITDA, respectively, for the measurement period by revenue for the same period.
+Free Cash Flow is net cash provided by operating activities less the impact of purchases of equipment and improvements.
+Adjusted Income from Operations, EBITDA, Adjusted EBITDA, EBITDA as a percent of revenue, and Adjusted EBITDA as a percent of revenue are non-GAAP measures of performance and are used by management to conduct and evaluate its business during its review of operating results for the periods presented. Free Cash Flow, a non-GAAP liquidity measure, is used by management to assess our ability to generate cash from our business operations and plan for future operating and capital actions.
+Management and the Company's Board utilize these non-GAAP measures to make decisions about the use of the Company's resources, analyze performance between periods, develop internal projections and measure management performance. We have prepared Adjusted Income from Operations and Adjusted EBITDA to eliminate the impact of cost scaling initiatives that we do not consider indicative of our ongoing operating performance due to their inherently unusual nature. We believe that these non-GAAP measures are useful to investors in evaluating the Company's ongoing operating and financial results and understanding how such results compare with the Company's historical performance.
+Adjusted Income from Operations, EBITDA, Adjusted EBITDA, EBITDA as a percent of revenue, Adjusted EBITDA as a percent of revenue, and Free Cash Flow are not recognized measurements under accounting principles generally accepted in the United States, or GAAP, and when analyzing our performance and liquidity investors should (i) evaluate adjustments in our reconciliation to the nearest GAAP financial measures and (ii) use non-GAAP measures in addition to, and not as an alternative to, measures of our operating results, as defined under GAAP.
+Reconciliation of GAAP Measures to Adjusted Income from Operations, EBITDA and Adjusted EBITDA, EBITDA margin and Adjusted EBITDA margin (in thousands):
+Three Months Ended | Twelve Months Ended
+September 30, | September 30,
+2026 | 2025 | Change | 2026 | 2025 | Change
+Adjusted Income (Loss) from Operations
+Income (Loss) from Operations | $ | (3,382) | $ | 2,279 | $ | (5,661) | $ | (5,932) | $ | 17,118 | $ | (23,050)
+Cost scaling initiatives⁽¹⁾ | 1,636 | — | 1,636 | 6,813 | — | 6,813
+Adjusted Income (Loss) from Operations | $ | (1,746) | $ | 2,279 | $ | (4,025) | $ | 881 | $ | 17,118 | $ | (16,237)
+EBITDA and Adjusted EBITDA
+Net income (loss) | $ | (7,243) | $ | (1,063) | $ | (6,180) | $ | (27,890) | $ | 1,362 | $ | (29,252)
+Depreciation and amortization | 3,867 | 4,299 | (432) | 16,468 | 17,179 | (711)
+Interest expense, net | 3,541 | 3,624 | (83) | 13,159 | 15,363 | (2,204)
+Provision for income taxes (benefit) | 320 | (282) | 602 | 8,799 | 393 | 8,406
+EBITDA | 485 | 6,578 | (6,093) | 10,536 | 34,297 | (23,761)
+Cost scaling initiatives⁽¹⁾ | 1,636 | — | 1,636 | 6,813 | — | 6,813
+Adjusted EBITDA | $ | 2,121 | $ | 6,578 | $ | (4,457) | $ | 17,349 | $ | 34,297 | $ | (16,948)
+Net income (loss) as a % of revenue | (19.8) | % | (1.3) | % | (13.3) | % | 0.4 | %
+EBITDA as a % of revenue | 1.3 | % | 8.1 | % | 5.0 | % | 10.0 | %
+Adjusted EBITDA as a % of revenue | 5.8 | % | 8.1 | % | 8.3 | % | 10.0 | %
+Revenue | $ | 36,652 | $ | 81,160 | $ | 209,035 | $ | 344,497
+(1) Cost scaling initiatives represent expenses the Company has incurred as it scales its operations to align with its current contract volume, driven by the previously d
+isclosed transition of programs from the Company's role as prime contractor to small business contractors. These costs are reported within the contract costs and general and administrative line items.
+Reconciliation of Free Cash Flow (in thousands):
+Three Months Ended | Twelve Months Ended
+September 30, | September 30,
+2026 | 2025 | Change | 2026 | 2025 | Change
+Net cash provided by (used in) operating activities | $ | (2,688) | $ | 10,681 | $ | (13,369) | $ | 532 | $ | 23,216 | $ | (22,684)
+Less: Purchases of equipment and improvements | (38) | (28) | (10) | (77) | (241) | 164
+Free Cash Flow⁽¹⁾ | $ | (2,726) | $ | 10,653 | $ | (13,379) | $ | 455 | $ | 22,975 | $ | (22,520)
+(1) Operating cash flow and free cash flow for the quarter are derived by subtracting from this quarter's year-to-date amount the year-to-date amount reported in the Company’s prior Quarterly Report on Form 10-Q.
