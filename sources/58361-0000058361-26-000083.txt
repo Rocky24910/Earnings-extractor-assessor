@@ -1,0 +1,194 @@
+Company: LEE ENTERPRISES, Inc (CIK 58361)
+Accession: 0000058361-26-000083
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm
+Saved: 2026-12-12T06:08:01+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 lee-2026927xexx991.htm EX-99.1
+Lee Enterprises Reports Fourth Quarter and Full Year FY26 Results
+FY26 Net Income improved $37 million over the prior year
+Exceeded top end of guidance for fiscal 2026 Adjusted EBITDA(1)
+34% YOY Adjusted EBITDA(1) growth in fiscal 2026
+Digital advertising revenue increased in Q4
+Total Digital Revenue(2) represents 59% of total revenue in Q4
+DAVENPORT, Iowa (December 10, 2026) — Lee Enterprises, Incorporated (NASDAQ: LEE), a digital-first subscription platform providing high quality, trusted, local news, information and a major platform for advertising with 193 owned and managed brands across 28 states, today reported preliminary fourth quarter fiscal 2026 financial results(3) for the period ended September 27, 2026.
+“Our fourth quarter results demonstrate continued progress in building shareholder value and advancing Lee’s digital-first strategy,” said Nathan Bekke, Lee’s President and Chief Executive Officer. "We generated positive net income for the second consecutive quarter and delivered full-year net income of $1.4 million, reflecting our first fiscal year with positive net income since 2022. We also delivered our sixth consecutive quarter of year-over-year Adjusted EBITDA growth on a comparable basis(4), with full-year Adjusted EBITDA increasing 34% over the prior year. This performance exceeded both our initial fiscal year outlook and the revised outlook we issued last quarter. These results reflect the sustained efforts of our teams and disciplined execution across the business.”
+“Digital advertising revenue returned to year-over-year growth during the fourth quarter, marking an important step in our digital transformation,” Bekke continued. “Our focus remains on building long-term relationships with local advertisers and delivering solutions designed to help them reach audiences and grow their businesses. We are encouraged by this progress as we continue to invest in our digital capabilities and the trusted local journalism that distinguishes Lee in the communities we serve.”
+“Exceeding our fiscal year Adjusted EBITDA outlook while delivering another quarter of positive net income demonstrates the progress we are making in strengthening Lee’s financial performance,” added Josh Rinehults, Lee’s Vice President, Chief Financial Officer and Treasurer. “We ended the quarter with $56 million in cash, giving us the financial flexibility to invest in digital growth while staying disciplined about how we deploy capital.”
+“We enter fiscal 2027 focused on sustaining our operating progress and working to translate our digital transformation into lasting value for shareholders,” Bekke concluded. “We're expecting our second consecutive year of Adjusted EBITDA growth, excluding the impact of the cyber insurance proceeds in fiscal 2026. Our priorities remain clear: grow our digital business, improve profitability and continue delivering the local news and advertising solutions our communities rely on.”
+For the fourth quarter ended September 27, 2026:
+•Total operating revenue was $123 million.
+•Total Digital Revenue was $72 million and represented 59% of our total operating revenue.
+•Revenue from digital-only subscribers totaled $23 million. Digital-only subscription revenue increased 14% annually over the past three years. Digital-only subscribers totaled 594,000 at the end of the quarter.
+•Digital advertising and marketing services revenue represented 78% of our total advertising revenue and totaled $44 million. Digital advertising revenue increased 0.4% over the prior year quarter, or 2% on a same-store basis(5). Amplified Digital® Agency revenue totaled $27 million in the quarter.
+1
+•Digital services revenue, which is predominantly from BLOX Digital, totaled $5 million.
+•Total Print Revenue was $50 million.
+•Operating expenses totaled $116 million and Cash Costs(1) totaled $109 million, representing 19% and 13% decreases compared to the prior year, respectively.
+•Net income totaled $3 million, an improvement of $9 million over the prior year quarter.
+•Adjusted EBITDA totaled $15 million, an improvement of 1% over the prior year quarter.
+For the fiscal year ended September 27, 2026:
+•Total operating revenue was $501 million.
+•Total Digital Revenue was $282 million and represented 56% of our total operating revenue.
+•Total Print Revenue was $219 million.
+•Operating expenses totaled $474 million and Cash Costs(1) totaled $452 million, representing 17% and 14% decreases compared to the prior year, respectively. During the year, operating expenses were reduced by $6 million due to business interruption insurance recoveries(7), recorded in the Insurance proceeds line item and included in Adjusted EBITDA. Operating expenses were further reduced by $1 million from insurance recoveries related to expenses incurred in response to the prior year cyber incident, recorded in Restructuring costs and other. Operating expenses in the prior year included $4 million of cyber restoration expenses, which are included in the line Restructuring costs and other. Excluding these business interruption insurance proceeds and expense reimbursements, operating expenses decreased 15% compared to the prior year.
+•Net income totaled $1 million, an improvement of $37 million over the prior year.
+•Adjusted EBITDA totaled $61 million, an improvement of $16 million, or 34%, over the prior year.
+2027 Fiscal Year Outlook:
+Adjusted EBITDA(1) | YOY growth in the low single digits(9)
+Debt and Liquidity:
+The Company has $450 million of debt outstanding under our Credit Agreement with BH Finance. The financing has favorable terms including a 25-year maturity, a fixed annual interest rate, no fixed principal payments, and no financial performance covenants. The $50 million private placement of common stock closed in February 2026 made operative certain amendments to the Credit Agreement with BH Finance, resulting in the fixed annual interest rate dropping to 5% from 9% for a five-year period(6).
+As of and for the period ended September 27, 2026:
+•The principal amount of debt totaled $450 million.
+•Cash on the balance sheet totaled $56 million. Debt, net of cash on the balance sheet, totaled $393 million.
+•Capital expenditures totaled $1 million for the quarter and $4 million for the year. We expect up to $10 million of capital expenditures in FY27.
+•For fiscal year 2026, cash paid for income taxes totaled $1 million. We expect cash paid for income taxes to total between $3 million and $9 million in FY27.
+2
+•We made no pension contributions in the fiscal year.
+•The Company is executing a strategic termination of our fully funded benefit pension plan, with the goal of reducing the long-term volatility tied to interest rate movement, mortality assumptions and asset performance, while preserving participant benefits and improving balance sheet flexibility.
+Conference Call Information:
+As previously announced, we will hold an earnings conference call and audio webcast today at 9:00 a.m. Central Time. The live webcast will be accessible at www.lee.net and will be available for replay 24 hours later. Questions from other participants may be submitted by participating in the webcast. To participate in the live conference call via telephone, please register at www.lee.net. Upon registering, a dial-in number and unique PIN will be provided to join the conference call.
+About Lee:
+Lee Enterprises is a digital-first subscription platform providing high quality, trusted, local news, information and a major platform for advertising with 193 owned and managed brands across 28 states. Lee's markets include St. Louis, MO; Buffalo, NY; Omaha, NE; Richmond, VA; Lincoln, NE; Madison, WI; and Davenport, IA. Lee Common Stock is traded on NASDAQ under the symbol LEE. For more information about Lee, please visit www.lee.net.
+Forward-Looking Statements:
+The Private Securities Litigation Reform Act of 1995 provides a “safe harbor” for forward-looking statements. This release contains information that may be deemed forward-looking that is based largely on our current expectations, and is subject to certain risks, trends and uncertainties that could cause actual results to differ materially from those anticipated.
+Any statements that are not statements of historical fact (including statements containing the words “may”, “will”, “would”, “could”, “believes”, “expects”, “anticipates”, “intends”, “plans”, “projects”, “considers” and similar expressions) generally should be considered forward-looking statements. Statements about our plans, strategies, prospects and expectations for our business and industry, as well as statements about how our responses to industry conditions may affect our future operations, are forward-looking statements. They reflect our current expectations, estimates and assumptions and involve risks and uncertainties that could cause actual results to differ materially from those anticipated. For a discussion of some of the risks and important factors that could cause actual results to differ from such forward-looking statements, see the risks and other factors detailed from time to time in the Company's most recent Annual Report on Form 10-K, our quarterly reports on Form 10-Q, and our other filings with the Securities and Exchange Commission. Furthermore, new risks and uncertainties emerge from time to time, and it is not possible for the Company to predict or assess the impact of every factor that may cause its actual results to differ from those contained in any forward-looking statements. Such forward-looking statements are not guarantees of performance and speak only as of the date the statement is made. Readers are cautioned not to place undue reliance on such forward-looking statements, which are made as of the date of this report. We do not undertake to publicly update or revise our forward-looking statements, except as required by law.
+For investor inquiries, contact:
+IR@lee.net
+(563) 383-2100
+3
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(UNAUDITED)
+Three months ended | Twelve months ended
+(Thousands of Dollars, Except Per Common Share Data) | September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Operating revenue:
+Print Advertising revenue | 12,770 | 15,301 | 58,713 | 69,168
+Digital Advertising and marketing services revenue | 44,249 | 44,057 | 172,583 | 183,823
+Advertising and marketing services revenue | 57,019 | 59,358 | 231,296 | 252,991
+Print Subscription revenue | 30,449 | 41,585 | 131,265 | 164,172
+Digital Subscription revenue | 23,271 | 25,406 | 90,086 | 94,242
+Subscription revenue | 53,720 | 66,990 | 221,351 | 258,414
+Print Other revenue | 7,253 | 7,924 | 28,799 | 30,861
+Digital Other revenue | 4,966 | 4,833 | 19,510 | 20,075
+Other revenue | 12,219 | 12,757 | 48,309 | 50,936
+Total operating revenue | 122,958 | 139,105 | 500,956 | 562,341
+Operating expenses:
+Compensation | 45,513 | 51,667 | 186,502 | 216,017
+Newsprint and ink | 2,505 | 2,965 | 10,510 | 12,961
+Other operating expenses | 61,276 | 71,255 | 254,916 | 294,642
+Insurance proceeds | — | — | (6,401) | —
+Depreciation and amortization | 4,066 | 3,625 | 14,686 | 18,843
+(Gain) loss on asset sales, impairments and other, net | (5,418) | 5,321 | (6,394) | 2,956
+Restructuring costs and other | 7,659 | 7,045 | 20,406 | 25,850
+Total operating expenses | 115,601 | 141,879 | 474,225 | 571,269
+Equity in earnings of associated companies | 820 | 1,315 | 3,830 | 4,278
+Operating (loss) income | 8,177 | (1,459) | 30,561 | (4,650)
+Non-operating (expense) income:
+Interest expense | (5,691) | (10,140) | (29,126) | (40,505)
+Pension and OPEB related benefit and other, net | 2,645 | 145 | 4,376 | 2,506
+Settlement gain | — | — | 3,439 | —
+Total non-operating expense, net | (3,046) | (9,995) | (21,311) | (37,999)
+Income (loss) before income taxes | 5,131 | (11,454) | 9,250 | (42,649)
+Income tax expense (benefit) | 2,105 | (5,622) | 7,883 | (6,903)
+Net income (loss) | 3,026 | (5,832) | 1,367 | (35,746)
+Net income attributable to non-controlling interests | (436) | (583) | (1,859) | (1,847)
+Income (loss) attributable to Lee Enterprises, Incorporated | 2,590 | (6,414) | (492) | (37,593)
+Other comprehensive (loss) income, net of income taxes | (8,915) | 3,063 | (10,684) | 2,833
+Comprehensive loss attributable to Lee Enterprises, Incorporated | (6,325) | (3,351) | (11,176) | (34,760)
+Loss per common share:
+Basic | 0.12 | (1.06) | (0.03) | (6.20)
+Diluted | 0.12 | (1.06) | (0.03) | (6.20)
+4
+DIGITAL / PRINT REVENUE COMPOSITION
+(UNAUDITED)
+Three months ended | Twelve months ended
+(Thousands of Dollars) | September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Digital Advertising and Marketing Services Revenue | 44,249 | 44,057 | 172,583 | 183,823
+Digital Only Subscription Revenue | 23,271 | 25,406 | 90,086 | 94,242
+Digital Services Revenue | 4,966 | 4,833 | 19,510 | 20,075
+Total Digital Revenue | 72,486 | 74,296 | 282,179 | 298,140
+Print Advertising Revenue | 12,770 | 15,301 | 58,713 | 69,168
+Print Subscription Revenue | 30,449 | 41,585 | 131,265 | 164,172
+Other Print Revenue | 7,253 | 7,924 | 28,799 | 30,861
+Total Print Revenue | 50,472 | 64,809 | 218,777 | 264,201
+Total Operating Revenue | 122,958 | 139,105 | 500,956 | 562,341
+5
+RECONCILIATION OF NON-GAAP FINANCIAL MEASURES
+(UNAUDITED)
+The tables below reconcile the non-GAAP financial performance measure of Adjusted EBITDA to Net income (loss), its most directly comparable U.S. GAAP measure:
+Three months ended | Twelve months ended
+(Thousands of Dollars) | September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Net income (loss) | 3,026 | (5,832) | 1,367 | (35,746)
+Adjusted to exclude
+Income tax expense (benefit) | 2,105 | (5,622) | 7,883 | (6,903)
+Non-operating expenses, net | 3,046 | 9,995 | 21,311 | 37,999
+Equity in earnings of TNI and MNI(8) | (820) | (1,315) | (3,830) | (4,278)
+(Gain) loss on asset sales, impairments and other, net | (5,418) | 5,321 | (6,394) | 2,956
+Depreciation and amortization | 4,066 | 3,625 | 14,686 | 18,843
+Restructuring costs and other | 7,659 | 7,045 | 20,406 | 25,850
+Stock compensation | 629 | 429 | 1,352 | 1,757
+Add:
+Ownership share of TNI and MNI EBITDA (50%) | 926 | 1,413 | 4,221 | 4,901
+Adjusted EBITDA | 15,219 | 15,060 | 61,002 | 45,379
+The table below reconciles the non-GAAP financial performance measure of Cash Costs to Operating expenses, the most directly comparable U.S. GAAP measure:
+Three months ended | Twelve months ended
+(Thousands of Dollars) | September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Operating expenses | 115,601 | 141,879 | 474,225 | 571,269
+Adjustments
+Depreciation and amortization | 4,066 | 3,625 | 14,686 | 18,843
+(Gain) loss on asset sales, impairments and other, net | (5,418) | 5,321 | (6,394) | 2,956
+Restructuring costs and other | 7,659 | 7,045 | 20,406 | 25,850
+Insurance proceeds | — | — | (6,401) | —
+Cash Costs | 109,294 | 125,888 | 451,928 | 523,620
+6
+The table below reconciles the non-GAAP financial performance measure of Same-store Revenues to Operating Revenues, its most directly comparable U.S. GAAP measure:
+Three months ended | Twelve months ended
+(Thousands of Dollars) | September 27, 2026 | September 28, 2025 | September 27, 2026 | September 28, 2025
+Print Advertising Revenue | 12,770 | 15,301 | 58,713 | 69,168
+Exited operations | 2 | (2,254) | (3,411) | (10,187)
+Same-store, Print Advertising Revenue | 12,772 | 13,047 | 55,302 | 58,981
+Digital Advertising Revenue | 44,249 | 44,057 | 172,583 | 183,823
+Exited operations | — | (693) | (781) | (4,929)
+Same-store, Digital Advertising Revenue | 44,249 | 43,364 | 171,802 | 178,894
+Total Advertising Revenue | 57,019 | 59,358 | 231,296 | 252,991
+Exited operations | 2 | (2,947) | (4,192) | (15,116)
+Same-store, Total Advertising Revenue | 57,021 | 56,411 | 227,104 | 237,875
+Print Subscription Revenue | 30,449 | 41,585 | 131,265 | 164,172
+Exited operations | — | (27) | (3) | (169)
+Same-store, Print Subscription Revenue | 30,449 | 41,558 | 131,262 | 164,003
+Digital Subscription Revenue | 23,271 | 25,406 | 90,086 | 94,242
+Exited operations | — | — | (1) | (2)
+Same-store, Digital Subscription Revenue | 23,271 | 25,406 | 90,085 | 94,240
+Total Subscription Revenue | 53,720 | 66,990 | 221,351 | 258,414
+Exited operations | — | (27) | (4) | (171)
+Same-store, Total Subscription Revenue | 53,720 | 66,963 | 221,347 | 258,243
+Print Other Revenue | 7,253 | 7,924 | 28,799 | 30,861
+Exited operations | — | (16) | (1) | (15)
+Same-store, Print Other Revenue | 7,253 | 7,908 | 28,798 | 30,846
+Digital Other Revenue | 4,966 | 4,833 | 19,510 | 20,075
+Exited operations | — | — | — | —
+Same-store, Digital Other Revenue | 4,966 | 4,833 | 19,510 | 20,075
+Total Other Revenue | 12,219 | 12,757 | 48,309 | 50,936
+Exited operations | — | (16) | (1) | (15)
+Same-store, Total Other Revenue | 12,219 | 12,741 | 48,308 | 50,921
+Total Operating Revenue | 122,958 | 139,105 | 500,956 | 562,341
+Exited operations | 3 | (2,989) | (4,196) | (15,304)
+Same-store, Total Operating Revenue | 122,961 | 136,116 | 496,760 | 547,037
+7
+NOTES
+(1)The following are non-GAAP (Generally Accepted Accounting Principles) financial measures for which reconciliations to relevant U.S GAAP measures are included in tables accompanying this release:
+•Adjusted EBITDA is a non-GAAP financial performance measure that enhances financial statement users overall understanding of the operating performance of the Company. The measure isolates unusual, infrequent or non-cash transactions from the operating performance of the business. This allows users to easily compare operating performance among various fiscal periods and how management measures the performance of the business. This measure also provides users with a benchmark that can be used when forecasting future operating performance of the Company that excludes unusual, nonrecurring or one-time transactions. Adjusted EBITDA is a component of the calculation used by stockholders and analysts to determine the value of our business when using the market approach, which applies a market multiple to financial metrics. It is also a measure used to calculate the leverage ratio of the Company, which is a key financial ratio monitored and used by the Company and its investors. Adjusted EBITDA is defined as net income (loss), plus non-operating expenses, income tax expense, depreciation and amortization, assets loss (gain) on sales, impairments and other, restructuring costs and other, stock compensation and our 50% share of EBITDA from TNI and MNI, minus equity in earnings of TNI and MNI.
+•Cash Costs represent a non-GAAP financial performance measure of operating expenses which are measured on an accrual basis and settled in cash. This measure is useful to investors in understanding the components of the Company’s cash-settled operating costs. Periodically, the Company provides forward-looking guidance of Cash Costs, which can be used by financial statement users to assess the Company's ability to manage and control its operating cost structure. Cash Costs are defined as compensation, newsprint and ink and other operating expenses. Depreciation and amortization, assets loss (gain) on sales, impairments and other, other non-cash operating expenses and other expenses are excluded. Cash Costs also exclude restructuring costs and other, which are typically paid in cash.
+(2)Total Digital Revenue is defined as digital advertising and marketing services revenue (including Amplified Digital®), digital-only subscription revenue and digital services revenue.
+(3)This earnings release is a preliminary report of results for the periods included. The reader should refer to the Company's most recent reports on Form 10-Q and on Form 10-K for definitive information.
+(4)Comparable basis is a non-GAAP performance measure based on U.S. GAAP trends for Lee for the current period, excluding the extra week in fiscal 2024. The fourth quarter and full year of fiscal 2025 consisted of 13 weeks and 52 weeks, respectively. The fourth quarter and full year of fiscal 2024 consisted of 14 weeks and 53 weeks, respectively.
+(5)Same-store revenues is a non-GAAP performance measure based on U.S. GAAP revenues for Lee for the current period, excluding exited operations. Exited operations include (1) business divestitures and (2) the elimination of stand-alone print products discontinued within our markets.
+(6)The Company's current debt balance is $450 million, reflecting the outstanding balance of the $576 million term loan originally incurred under the credit agreement with BH Finance LLC dated January 29, 2020 (the "Credit Agreement"). Excess Cash Flow was previously defined under the Credit Agreement as any cash greater than $20.0 million on the balance sheet in accordance with U.S. GAAP at the end of each fiscal quarter, beginning with the quarter ending June 28, 2020. Concurrently with the execution of the Stock Purchase Agreement, we entered into the Second Amendment to the Credit Agreement. The amendments set forth therein became operative upon the Company's receipt of the proceeds from the Private Placement at the Closing. The amendments include a reduction of the applicable margin on our 25-year term loan from 9% to 5% for a period of five years following the closing and amending the definition of Excess Cash Flow such that the
+8
+minimum amount of cash on hand held by us before being deemed Excess Cash Flow would be equal to $64.0 million.
+(7)FY25 revenue and Adjusted EBITDA were materially impacted by a cyber incident in February 2025. The FY25 impact on revenue and Adjusted EBITDA was approximately $12 million and $8 million, respectively. These metrics exclude any potential reimbursement from cyber insurance carrier in FY25. For the twelve months ended September 27 2026, we received $6.4 million in business interruption reimbursements that were recorded on their own line in "Operating Expenses" and included in Adjusted EBITDA. The remaining business-interruption claims remain under review.
+(8)TNI refers to TNI Partners publishing operations in Tucson, AZ. MNI refers to Madison Newspapers, Inc. publishing operations in Madison, WI.
+(9)FY26 Adjusted EBITDA includes $6.4 million of business interruption proceeds from the February 2025 cyber incident. FY27 Adjusted EBITDA guidance of "growth in the low single digits" is based on FY26 Adjusted EBITDA excluding those proceeds.
+9

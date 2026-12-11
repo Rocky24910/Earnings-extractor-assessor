@@ -2785,5 +2785,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/earnrelfy26q4.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/785557/000162828026078197/0001628280-26-078197-index.htm",
     "saved_at": "2026-12-11T06:08:04+08:00"
+  },
+  {
+    "cik": "23197",
+    "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+    "accession": "0000023197-26-000134",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 62.729,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 62,729,000"
+      },
+      "operating_income": {
+        "value": -5.834,
+        "unit": "USD millions",
+        "quote": "Operating loss from continuing operations | (5,834,000)"
+      },
+      "net_income": {
+        "value": -14.54,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (14,540,000)"
+      },
+      "diluted_eps": {
+        "value": -0.67,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.67)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "margins",
+        "claim": "The CEO says gross profit rose from 38.2% to 41.8% of net sales and Adjusted EBITDA from $3.8 million to $7.2 million against the same quarter last year.",
+        "quote": "in the first quarter, we increased gross profit from 38.2% of net sales to 41.8%, Adjusted EBITDA from $3.8 million to $7.2 million"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO expects the sale of the S&S business to close in January 2027.",
+        "quote": "expect to have all closing conditions satisfied soon to enable a closing of the sale of our S&S business in January 2027"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The President of Allerium says first-quarter bookings were $81.0 million, a 1.29x book-to-bill ratio, with funded backlog of about $539 million.",
+        "quote": "generating $81.0 million of first quarter bookings and a 1.29x book-to-bill ratio, and increasing funded backlog to approximately $539 million"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company is \"on track\" with its plan, and the President of Allerium speaks of \"strong momentum\"; neither names a setback."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/23197-0000023197-26-000134.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm",
+    "saved_at": "2026-12-12T06:08:01+08:00"
+  },
+  {
+    "cik": "58361",
+    "company": "LEE ENTERPRISES, Inc",
+    "accession": "0000058361-26-000083",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-27",
+    "period_label": "quarter ended 27 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 122.958,
+        "unit": "USD millions",
+        "quote": "Total operating revenue | 122,958"
+      },
+      "operating_income": {
+        "value": 8.177,
+        "unit": "USD millions",
+        "quote": "Operating (loss) income | 8,177"
+      },
+      "net_income": {
+        "value": 2.59,
+        "unit": "USD millions",
+        "quote": "Income (loss) attributable to Lee Enterprises, Incorporated | 2,590"
+      },
+      "diluted_eps": {
+        "value": 0.12,
+        "unit": "USD per share",
+        "quote": "Diluted | 0.12"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027 the company expects Adjusted EBITDA to grow in the low single digits year on year.",
+      "quote": "Adjusted EBITDA(1) | YOY growth in the low single digits(9)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says Lee made positive net income for the second quarter in a row and $1.4 million for the full year.",
+        "quote": "We generated positive net income for the second consecutive quarter and delivered full-year net income of $1.4 million"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says digital advertising revenue grew year on year in the fourth quarter.",
+        "quote": "Digital advertising revenue returned to year-over-year growth during the fourth quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects a second year of Adjusted EBITDA growth, excluding the cyber insurance proceeds in fiscal 2026.",
+        "quote": "We're expecting our second consecutive year of Adjusted EBITDA growth, excluding the impact of the cyber insurance proceeds in fiscal 2026."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CFO says the quarter ended with $56 million in cash.",
+        "quote": "We ended the quarter with $56 million in cash"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of \"continued progress\" and say they are \"encouraged\", while noting that total revenue fell."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/58361-0000058361-26-000083.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
+    "saved_at": "2026-12-12T06:08:01+08:00"
   }
 ]
