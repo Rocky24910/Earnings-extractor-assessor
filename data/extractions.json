@@ -2914,5 +2914,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
     "saved_at": "2026-12-12T06:08:01+08:00"
+  },
+  {
+    "cik": "69891",
+    "company": "NATIONAL BEVERAGE CORP",
+    "accession": "0001437749-26-039529",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 310.879,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 310,879"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 33.585,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 33,585"
+      },
+      "diluted_eps": {
+        "value": 0.36,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .36"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net sales rose on volume growth in Power+ and branded soft drinks, plus higher average selling prices.",
+        "quote": "Our second quarter net sales benefited from volume growth in both Power+ brands and branded carbonated soft drinks, complemented by continued increases in average selling prices"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Higher packaging costs, mainly aluminium, cut gross margin by more than 760 basis points.",
+        "quote": "Higher packaging costs, primarily aluminum, negatively impacted gross margin by more than 760 basis points."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Lower aluminium futures and price adjustments are said to support improved margins in coming quarters.",
+        "quote": "Recent aluminum futures price declines, coupled with ongoing selling price adjustments, provide a framework for improved margins in the coming quarters."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The spokesperson is encouraged by sales growth but says packaging, ingredient, fuel and freight costs hurt gross profit."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/69891-0001437749-26-039529.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+    "saved_at": "2026-12-13T06:08:05+08:00"
+  },
+  {
+    "cik": "15847",
+    "company": "BUTLER NATIONAL CORP",
+    "accession": "0000015847-26-000056",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 34.317,
+        "unit": "USD millions",
+        "quote": "Revenue | $ 34,317"
+      },
+      "operating_income": {
+        "value": 12.999,
+        "unit": "USD millions",
+        "quote": "Operating Income | $ 12,999"
+      },
+      "net_income": {
+        "value": 9.357,
+        "unit": "USD millions",
+        "quote": "Net Income | $ 9,357"
+      },
+      "diluted_eps": {
+        "value": 0.15,
+        "unit": "USD per share",
+        "quote": "Diluted Earnings Per Share | $ 0.15"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue rose 48% and operating income 84% in the second quarter.",
+        "quote": "Butler National delivered strong second-quarter financial results, with revenue increasing 48% and operating income increasing 84%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The consolidated operating margin was about 38%, against 30% a year earlier.",
+        "quote": "resulting in a consolidated operating margin of approximately 38%, compared to 30% in the prior-year quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "Aircraft modification programmes can make revenue and profit vary from quarter to quarter.",
+        "quote": "the timing, size and scope of individual aircraft modification programs, as well as the mix of products and services delivered, can result in meaningful variability in revenue and operating profitability from quarter to quarter."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Management will focus on execution, working capital, cost control and financial flexibility.",
+        "quote": "Looking ahead, we remain focused on operational execution, managing working capital, controlling costs and maintaining the financial flexibility necessary to support our businesses and pursue attractive investment opportunities."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The interim CEO calls the results strong, while warning that quarterly results can vary with programme timing."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/15847-0000015847-26-000056.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
+    "saved_at": "2026-12-13T06:08:05+08:00"
   }
 ]
