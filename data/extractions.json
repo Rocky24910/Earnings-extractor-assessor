@@ -3036,5 +3036,105 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
     "saved_at": "2026-12-13T06:08:05+08:00"
+  },
+  {
+    "cik": "54187",
+    "company": "MAYS J W INC",
+    "accession": "0001206774-26-000636",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 5.558088,
+        "unit": "USD millions",
+        "quote": "Revenues from Operations for the three months ended October 31, 2026 were $5,558,088 compared to revenues of $5,251,414 in the comparable 2025 three-month period."
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": -0.096416,
+        "unit": "USD millions",
+        "quote": "Net loss for the three months ended October 31, 2026 was $(96,416), or $(.05) per share"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Net loss for the three months ended October 31, 2026 was $(96,416), or $(.05) per share"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/54187-0001206774-26-000636.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/0001206774-26-000636-index.htm",
+    "saved_at": "2026-12-16T06:08:00+08:00"
+  },
+  {
+    "cik": "779544",
+    "company": "ARK RESTAURANTS CORP",
+    "accession": "0000779544-26-000042",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-03",
+    "period_label": "quarter ended 3 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 37.495,
+        "unit": "USD millions",
+        "quote": "TOTAL REVENUES | $ | 37,495"
+      },
+      "operating_income": {
+        "value": -3.24,
+        "unit": "USD millions",
+        "quote": "OPERATING LOSS | (3,240)"
+      },
+      "net_income": {
+        "value": -3.508,
+        "unit": "USD millions",
+        "quote": "NET LOSS ATTRIBUTABLE TO ARK RESTAURANTS CORP. | $ | (3,508)"
+      },
+      "diluted_eps": {
+        "value": -0.97,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.97)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the ongoing Bryant Park litigation significantly affected fourth-quarter and full-year results.",
+        "quote": "Our fourth quarter and fiscal year results were significantly affected by our ongoing litigation involving our Bryant Park operations"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Fees related to the dispute exceeded $500,000 in the quarter and were about $2.1 million for the year.",
+        "quote": "Legal, consulting and public affairs fees related to the dispute exceeded $500,000 in the quarter and totaled approximately $2.1 million for the year."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The event business at the Bryant Park Grill has suffered, hurting revenue and cash flow.",
+        "quote": "our event business at the Bryant Park Grill has suffered, which has impacted our revenue and cash flow"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "Las Vegas operations at New York-New York kept increasing cash flow despite lower traffic on the Strip.",
+        "quote": "our operations at the New York-New York Hotel and Casino in Las Vegas continued to show increased cash flow despite lower customer traffic on the Las Vegas Strip"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO puts litigation costs, weaker events business and soft D.C. and Florida markets first, with Las Vegas and two restaurants as the positives."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/779544-0000779544-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
+    "saved_at": "2026-12-16T06:08:00+08:00"
   }
 ]
