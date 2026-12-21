@@ -47254,5 +47254,224 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-21T06:37:26+08:00"
+  },
+  {
+    "accession": "0000072331-26-000085",
+    "cik": "72331",
+    "company": "NORDSON CORP",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was too old to use. The quote is in the release and its 848,124 USD thousands holds 848.124 USD millions."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was too old to use. The quote is in the release and its 241,473 USD thousands holds 241.473 USD millions."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was too old to use. The quote is in the release and its 180,464 USD thousands holds 180.464 USD millions."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today: data.sec.gov was blocked and sec_cache/ was too old to use. The quote is in the release and holds 3.22."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No filed figure could be read today, so S1 rests on the quotes: all four are in the release and hold 848,124, 241,473, 180,464 and 3.22. The check against the SEC filing is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, with the fiscal 2027 sales guidance of $3,245 to $3,365 million. The extract does not carry the adjusted earnings guidance of $12.85 to $13.55 per share."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The four figures and the sales guidance can be used as they stand. One point off for M2: the extract says EBITDA margins were \"at their best\", but the release says \"best-in-class\", which compares with peers."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "848.124 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "241.473 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "180.464 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "3.22 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Judged on the release: sales 848,124 against 751,820 USD thousands (+12.8%), and it calls all three segments' sales (382, 239 and 227 million) all-time quarterly records. The earlier guidance range is not in the release, so that part is untested."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Judged on the release: fiscal 2026 sales rose 10.2% to a record $3.1 billion, and EBITDA was 32% of sales in both years. \"Best-in-class\" compares with peers, which the release cannot test. Q4 EBITDA margin slipped to 33% from 34%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, judged on the release: consistent with the trend, as Q4 sales rose 12.8% and operating profit rose to 241,473 from 214,261 USD thousands. The $815 million backlog itself has no table to test it."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, judged on the release: consistent with the trend. The guidance of 3,245 to 3,365 million is 5.5% to 9.4% above fiscal 2026 sales of 3,076.1 million, though slower than the 10.2% growth of fiscal 2026."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Judged on the release: Q4 sales rose 12.8%, net income rose to 180,464 from 151,634 USD thousands and diluted EPS to 3.22 from 2.69. Gross margin slipped to 54.7% from 56.3%, but positive still fits."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 848.124,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 241.473,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 180.464,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 3.22,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 28.47142634803401,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 21.278020666789292,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says each of the three segments had record quarterly sales, and sales and adjusted earnings were at the high end of guidance.",
+        "quote": "Our team delivered a strong finish to fiscal 2026, with record quarterly sales in each of our three segments and sales and adjusted earnings at the high end of our latest guidance ranges.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2026 brought record sales while keeping EBITDA margins at their best.",
+        "quote": "Fiscal 2026 was another strong year for Nordson, with record sales while maintaining our best-in-class EBITDA margins.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company enters fiscal 2027 with a backlog of about $815 million, up 36% on the prior year end.",
+        "quote": "we enter fiscal 2027 with approximately $815 million in backlog, up 36% from the prior year end, excluding backlog associated with the newly acquired Contrinex business.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects another year of strong, profitable growth, while noting a dynamic macroeconomic and geopolitical environment.",
+        "quote": "Our fiscal 2027 outlook reflects our confidence in the business, and we believe we are well-positioned to deliver another year of strong, profitable growth.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a strong finish, record sales and confidence in fiscal 2027, with only a brief note that the environment can be dynamic."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-22T06:37:35+08:00"
   }
 ]
