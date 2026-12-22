@@ -3266,5 +3266,136 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
     "saved_at": "2026-12-17T06:08:07+08:00"
+  },
+  {
+    "cik": "10048",
+    "company": "BARNWELL INDUSTRIES INC",
+    "accession": "0001140361-26-048643",
+    "release_date": "2026-12-18",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 3.006,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 3,006,000"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 1.181,
+        "unit": "USD millions",
+        "quote": "Net earnings (loss) attributable to Barnwell Industries, Inc. | $ | 1,181,000"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Net loss attributable to Barnwell Industries, Inc. | $ | 0.08"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CFO says the company cut its cost structure, tripled oil and gas segment operating profit and had positive Adjusted EBITDA in each of the last three quarters of fiscal 2026.",
+        "quote": "significantly reduced our cost structure, tripled oil and gas segment operating profit and generated positive Adjusted EBITDA in each of the final three quarters of fiscal 2026."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The company says full-year revenue fell mainly because of lower production volumes after earlier divestitures, partly offset by stronger commodity prices.",
+        "quote": "The decrease was primarily attributable to lower production volumes following prior-year divestitures, partially offset by stronger commodity prices."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says general and administrative expenses fell about 15% in fiscal 2026.",
+        "quote": "General and administrative expenses declined approximately 15% to $5.6 million from $6.6 million in fiscal 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the debt-free balance sheet and better liquidity let the company evaluate a broad range of strategic opportunities.",
+        "quote": "With a debt-free balance sheet, enhanced liquidity, and an established public company platform, Barnwell has the flexibility to evaluate a broad range of strategic opportunities."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CFO speaks of substantial progress, a stronger foundation and being better positioned for growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/10048-0001140361-26-048643.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048643/ef20087890_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048643/0001140361-26-048643-index.htm",
+    "saved_at": "2026-12-23T06:07:56+08:00"
+  },
+  {
+    "cik": "66382",
+    "company": "MILLERKNOLL, INC.",
+    "accession": "0000066382-26-000180",
+    "release_date": "2026-12-16",
+    "period_end": "2026-11-28",
+    "period_label": "quarter ended 28 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 940.1,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 940.1"
+      },
+      "operating_income": {
+        "value": 46.0,
+        "unit": "USD millions",
+        "quote": "Operating earnings | 46.0"
+      },
+      "net_income": {
+        "value": 21.0,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to MillerKnoll, Inc. | $ | 21.0"
+      },
+      "diluted_eps": {
+        "value": 0.3,
+        "unit": "USD per share",
+        "quote": "Earnings per share - diluted | $0.30"
+      }
+    },
+    "guidance": {
+      "text": "MillerKnoll expects net sales of $928 million to $968 million in the third quarter of fiscal 2027.",
+      "quote": "Net sales | $928 million to $968 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says second quarter sales were below the company's expectations because macroeconomic uncertainty weighed on demand.",
+        "quote": "Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says earnings per share met the low end of guidance, helped by disciplined cost management.",
+        "quote": "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross margin fell 90 basis points, mainly from inflationary cost pressure and lower sales.",
+        "quote": "Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization"
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO expects recent actions to save about $20 million a year, which is reflected in the second-half outlook.",
+        "quote": "recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO says sales were below expectations and demand was weak, but is confident that cost savings and growth initiatives will help."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/66382-0000066382-26-000180.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/0000066382-26-000180-index.htm",
+    "saved_at": "2026-12-23T06:07:56+08:00"
   }
 ]
