@@ -48349,5 +48349,224 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-24T06:37:32+08:00"
+  },
+  {
+    "accession": "0000066382-26-000180",
+    "cik": "66382",
+    "company": "MILLERKNOLL, INC.",
+    "period_end": "2026-11-28",
+    "period_label": "quarter ended 28 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today, as Claude's cloud blocked the request to the SEC. The quote is in the release and holds 940.1."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today, as Claude's cloud blocked the request to the SEC. The quote is in the release and holds 46.0."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today, as Claude's cloud blocked the request to the SEC. The quote is in the release and holds 21.0, the share attributable to MillerKnoll."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today, as Claude's cloud blocked the request to the SEC. The quote is in the release and holds 0.30. Adjusted diluted EPS was 0.43."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers: 940.1, 46.0, 21.0 and 0.30. The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 4,
+        "reason": "All four figures are there, with the third-quarter sales guidance. One point off: the extract leaves out the full-year guidance, which the company cut to $3.76-3.86 billion of sales from $3.88-4.03 billion."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The four figures can be used as they stand, pending the 10-Q. One point off: the analyst must open the release to learn that full-year guidance was cut, for sales and for adjusted EPS ($1.65-1.85 from $1.85-2.15)."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "940.1 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "46 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "21 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.30 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Judged on the release's tables: net sales fell 1.6% on a year ago to 940.1 from 955.2, and full-year sales guidance was cut to $3.76-3.86 billion from $3.88-4.03 billion. The second-quarter guidance and the cause given cannot be tested."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The release does not give the second-quarter guidance range, so \"met the low end\" cannot be tested. Its tables show reported diluted EPS down 14.3% to 0.30 from 0.35, adjusted EPS flat at 0.43 and operating expenses down 3.4%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: gross margin was 38.1% against 39.0% a year ago, a fall of 90 basis points. The operating margin also fell, to 4.9% from 5.1%. The causes given cannot be tested."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook: consistent with the trend in the release's tables, as operating expenses fell 3.4% to 312.6 from 323.7. The $20 million itself cannot be tested. Adjusted operating expenses are guided to $310-320 million next quarter, up from 301.0."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Judged on the release's tables: net sales fell 1.6%, operating earnings 5.2% and diluted EPS 14.3% on a year ago, while adjusted EPS was flat at 0.43 and orders rose 0.4%. Balanced fits."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 940.1,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 46.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 21.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.3,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.893096479097968,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 2.2338049143708116,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says second quarter sales were below the company's expectations because macroeconomic uncertainty weighed on demand.",
+        "quote": "Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says earnings per share met the low end of guidance, helped by disciplined cost management.",
+        "quote": "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross margin fell 90 basis points, mainly from inflationary cost pressure and lower sales.",
+        "quote": "Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO expects recent actions to save about $20 million a year, which is reflected in the second-half outlook.",
+        "quote": "recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO says sales were below expectations and demand was weak, but is confident that cost savings and growth initiatives will help."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:24+08:00"
   }
 ]
