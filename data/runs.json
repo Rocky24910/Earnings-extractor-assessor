@@ -11199,5 +11199,86 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-30T06:37:29+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-30-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 3,
+      "total": 3,
+      "failures": []
+    },
+    "counts": {
+      "to_assess": 3,
+      "checked": 3,
+      "rechecks": 1,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 12
+    },
+    "companies": [
+      {
+        "cik": "66382",
+        "company": "MILLERKNOLL, INC.",
+        "accession": "0000066382-26-000180",
+        "period_label": "quarter ended 28 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 4,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1782303",
+        "company": "Serapha Bio, Inc.",
+        "accession": "0001193125-26-507016",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 2
+        }
+      },
+      {
+        "cik": "795266",
+        "company": "KB HOME",
+        "accession": "0000795266-26-000085",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 4,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 3 extractions: 0 figures confirmed, 0 mismatches, 12 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-30T06:08:00+08:00",
+      "watch_brief": "briefs/2026-12-30-watch.md",
+      "brief_says": 12,
+      "saved_for_run": 12,
+      "match": true
+    },
+    "offline": false
   }
 ]
