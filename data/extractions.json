@@ -3504,5 +3504,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.htm",
     "saved_at": "2026-12-30T06:08:00+08:00"
+  },
+  {
+    "cik": "1785530",
+    "company": "Werewolf Therapeutics, Inc.",
+    "accession": "0001193125-26-513492",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The company expects its cash, including the private placement, to last into the second half of 2029.",
+        "quote": "with cash runway into the second half of 2029"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the company is positioned to take its Phase 3 trial through topline data and a potential drug application.",
+        "quote": "we are positioned to advance our pivotal Phase 3 CRPS-RISE trial through topline data and a potential NDA submission"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company is positioned to advance its main trial and believes the drug has the potential to be transformative."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1785530-0001193125-26-513492.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+    "saved_at": "2026-12-31T06:07:59+08:00"
+  },
+  {
+    "cik": "1378590",
+    "company": "Bridgeline Digital, Inc.",
+    "accession": "0001437749-26-040825",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 3.77,
+        "unit": "USD millions",
+        "quote": "Total net revenue | 3,770"
+      },
+      "operating_income": {
+        "value": -0.63,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (630 | )"
+      },
+      "net_income": {
+        "value": -0.573,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (573 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.05 | )"
+      }
+    },
+    "guidance": {
+      "text": "Bridgeline expects to generate cash in fiscal 2027.",
+      "quote": "Bridgeline expects to generate cash in fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says fourth-quarter total revenue was $3.8 million, compared with $3.9 million a year earlier.",
+        "quote": "Total Revenue: $3.8 million, compared with $3.9 million in the prior year quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says operating expenses were cut by 8% in the year, to position the company for a cash positive fiscal 2027.",
+        "quote": "all while cutting operating expenses by 8% to position us for a cash positive FY27."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says fourth-quarter gross margin was 62%, compared with 66% a year earlier.",
+        "quote": "Gross margin was 62% for the quarter ended September 30, 2026, as compared to 66% for the same period last year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters fiscal 2027 with a sales pipeline 20% larger than a year ago.",
+        "quote": "We enter fiscal 2027 with a pipeline 20% larger than a year ago"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a record year for new-customer wins and points to a larger pipeline and a cash positive fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1378590-0001437749-26-040825.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/ex_1062162.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/0001437749-26-040825-index.htm",
+    "saved_at": "2026-12-31T06:07:59+08:00"
   }
 ]
