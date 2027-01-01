@@ -51787,5 +51787,859 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2027-01-01T06:37:34+08:00"
+  },
+  {
+    "accession": "0000066382-26-000180",
+    "cik": "66382",
+    "company": "MILLERKNOLL, INC.",
+    "period_end": "2026-11-28",
+    "period_label": "quarter ended 28 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 940.1."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 46.0."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 21.0, the share attributable to MillerKnoll."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 0.30. Adjusted diluted EPS was 0.43."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers: 940.1, 46.0, 21.0 and 0.30. The check against the 10-Q is still to come."
+      },
+      "S2": {
+        "score": 4,
+        "reason": "All four figures are there, with the third-quarter sales guidance. One point off: the extract leaves out the full-year guidance, which the company cut to $3.76-3.86 billion of sales from $3.88-4.03 billion."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The four figures can be used as they stand, pending the 10-Q. One point off: the analyst must open the release to learn that full-year guidance was cut, for sales and for adjusted EPS ($1.65-1.85 from $1.85-2.15)."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "940.1 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "46 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "21 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.30 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: net sales fell 1.6% on a year ago, to 940.1 from 955.2 million. The company also cut full-year sales guidance to $3.76-3.86 billion from $3.88-4.03 billion. The second-quarter guidance is not in the release."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The release does not give the second-quarter guidance range, so \"met the low end\" cannot be tested. Reported diluted EPS fell 14.3% to 0.30 from 0.35; adjusted EPS was flat at 0.43. Operating expenses did fall 3.4%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: gross margin was 38.1% against 39.0% a year ago, a fall of 90 basis points. The operating margin also fell, to 4.9% from 5.1%. The causes given cannot be tested."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook: consistent with the trend, as operating expenses fell 3.4% to 312.6 from 323.7 million. The $20 million itself cannot be tested. Adjusted operating expenses are guided up to $310-320 million next quarter from 301.0."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Balanced fits the release's tables: net sales fell 1.6%, operating earnings 5.2% and diluted EPS 14.3% on a year ago, while adjusted EPS was flat at 0.43."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 940.1,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 46.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 21.0,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.3,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.893096479097968,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 2.2338049143708116,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says second quarter sales were below the company's expectations because macroeconomic uncertainty weighed on demand.",
+        "quote": "Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says earnings per share met the low end of guidance, helped by disciplined cost management.",
+        "quote": "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross margin fell 90 basis points, mainly from inflationary cost pressure and lower sales.",
+        "quote": "Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO expects recent actions to save about $20 million a year, which is reflected in the second-half outlook.",
+        "quote": "recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO says sales were below expectations and demand was weak, but is confident that cost savings and growth initiatives will help."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:35+08:00"
+  },
+  {
+    "accession": "0000795266-26-000085",
+    "cik": "795266",
+    "company": "KB HOME",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 1,542,512 thousand, which is 1,542.512 million."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 72,576 thousand. It is homebuilding only; financial services pretax income of 11.435 million is separate."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 65,468 thousand, which is 65.468 million."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 1.07."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers: 1,542,512, 72,576 and 65,468 thousand, and 1.07. The check against a filed report is still to come."
+      },
+      "S2": {
+        "score": 4,
+        "reason": "All four figures are there, with first-quarter housing revenue guidance. One point off: the extract leaves out the guided housing gross margin of 11.2% to 12.8%, against 15.3% this quarter before inventory-related charges."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The figures can be used as they stand, pending the filed report. One point off: the analyst must open the release for the gross margin guidance and the 24% fall in net orders."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "1,542.512 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "72.576 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "65.468 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "1.07 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: revenue fell 9.0% on a year ago, to 1,542.512 from 1,694.378 million."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Judged on the release's tables: homebuilding operating income was 72.576 of 1,534.027 million (4.7%), against 117.098 of 1,685.686 million (6.9%). Housing gross margin fell to 14.1% from 17.0%; the SG&A ratio fell to 9.4% from 10.0%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook: a low first quarter fits the guidance of $900-950 million of housing revenues, against 1,522.5 million this quarter, and net orders down 24%. That later quarters will be higher cannot be tested yet."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The numbers cannot test a new initiative. In the release's tables, SG&A fell to 142.451 from 168.544 million, but housing construction and land costs rose to 85.9% of housing revenues from 83.0%."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Cautious fits the release's tables: revenue fell 9.0% and net income 35.5% on a year ago, the homebuilding operating margin fell to 4.7% from 6.9%, and net orders were down 24%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 1542.512,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 72.576,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 65.468,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 1.07,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.7050525376787995,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 4.244245749789954,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says fourth-quarter revenues fell 9% from a year earlier to $1.54 billion.",
+        "quote": "Revenues decreased 9% to $1.54 billion.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The release says the homebuilding operating income margin fell to 4.7% from 6.9%, mainly because of a lower housing gross profit margin.",
+        "quote": "The homebuilding operating income margin was 4.7%, compared to 6.9%, primarily due to a lower housing gross profit margin, partially offset by a lower selling, general and administrative expense ratio.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects first-quarter 2027 revenues and profitability to be the lowest of the year.",
+        "quote": "we expect our first quarter revenues and profitability to represent the low points of the year",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The CEO says a companywide initiative has been launched to cut the cost of every home built, and overhead.",
+        "quote": "We have launched a companywide initiative to reduce the cost of every home we build, including development and directs, as well as our overhead",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "cautious",
+      "reason": "Management describes more challenging housing conditions, a volatile market and a low first quarter, while saying the company is well positioned."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:35+08:00"
+  },
+  {
+    "accession": "0001193125-26-513492",
+    "cik": "1785530",
+    "company": "Werewolf Therapeutics, Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty; the release, a merger-closing notice, gives no results. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty; the release, a merger-closing notice, gives no results. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty; the release, a merger-closing notice, gives no results. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty; the release, a merger-closing notice, gives no results. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Nothing extracted is wrong: the release gives no results, so the four figures are rightly empty, and both claim quotes are in the release. There is no figure to check against a 10-Q."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "The release gives none of the four figures and no revenue or profit guidance, so the empty figures are not a fault. The cash runway into the second half of 2029 is captured as a claim."
+      },
+      "S3": {
+        "score": 2,
+        "reason": "The extract holds no results and says so plainly. The analyst must open the company's filings for the quarter's figures, and the release for the balance sheet total of about $250 million."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "Outlook: the release puts the balance sheet at about $250 million, including $150 million of gross proceeds from the placement, but gives no spending rate. No filed figures could be read, so a runway into the second half of 2029 cannot be tested."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "Outlook: the release expects topline data in 2028, before the stated cash runway ends in the second half of 2029, but gives no cost for the trial. No filed figures could be read, so whether the money is enough cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "not supported",
+      "reason": "Positive is a fair reading of the CEO's words, but no fundamentals bear it out: the release gives no revenue, profit or spending figures, and the filed figures could not be read today."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The company expects its cash, including the private placement, to last into the second half of 2029.",
+        "quote": "with cash runway into the second half of 2029",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the company is positioned to take its Phase 3 trial through topline data and a potential drug application.",
+        "quote": "we are positioned to advance our pivotal Phase 3 CRPS-RISE trial through topline data and a potential NDA submission",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the company is positioned to advance its main trial and believes the drug has the potential to be transformative."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:35+08:00"
+  },
+  {
+    "accession": "0001437749-26-040825",
+    "cik": "1378590",
+    "company": "Bridgeline Digital, Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds 3,770 thousand, which is 3.770 million."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds a loss of 630 thousand, which is -0.630 million."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds a loss of 573 thousand, which is -0.573 million."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The SEC data could not be read today: the request was blocked and sec_cache/ was 21 hours old. The quote is in the release and holds a loss of 0.05."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers: 3,770, a loss of 630 and a loss of 573 thousand, and a loss of 0.05 per share. The check against a filed report is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, with the only financial guidance the release gives: that it expects to generate cash in fiscal 2027."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The figures can be used as they stand, pending the filed report. One point off: the extract does not say that the operating loss widened to 0.630 from 0.482 million, and the net loss to 0.573 from 0.365 million."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "3.77 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "-0.63 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "-0.573 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "-0.05 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: total net revenue was 3.770 million against 3.871 million a year ago, a fall of 2.6%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Judged on the release's tables: full-year operating expenses fell 7.9%, to 11.668 from 12.668 million. In the fourth quarter they fell only 2.0%, to 2.964 from 3.024 million. The cash positive year ahead cannot be tested yet."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Judged on the release's table: gross profit was 2.334 of 3.770 million (61.9%), against 2.542 of 3.871 million (65.7%) a year ago."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives no pipeline figures, so the 20% cannot be tested. Fourth-quarter revenue fell 2.6% on a year ago, and full-year revenue rose 0.9%, to 15.522 from 15.383 million."
+      }
+    },
+    "tone": {
+      "verdict": "not supported",
+      "reason": "The quarter does not bear it out: revenue fell 2.6%, gross margin fell to 62% from 66%, and the net loss widened to 0.573 from 0.365 million. The full year was better: the net loss narrowed to 1.559 from 2.518 million."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 3.77,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": -0.63,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": -0.573,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": -0.05,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": -16.710875331564985,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": -15.198938992042438,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says fourth-quarter total revenue was $3.8 million, compared with $3.9 million a year earlier.",
+        "quote": "Total Revenue: $3.8 million, compared with $3.9 million in the prior year quarter.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says operating expenses were cut by 8% in the year, to position the company for a cash positive fiscal 2027.",
+        "quote": "all while cutting operating expenses by 8% to position us for a cash positive FY27.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says fourth-quarter gross margin was 62%, compared with 66% a year earlier.",
+        "quote": "Gross margin was 62% for the quarter ended September 30, 2026, as compared to 66% for the same period last year.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters fiscal 2027 with a sales pipeline 20% larger than a year ago.",
+        "quote": "We enter fiscal 2027 with a pipeline 20% larger than a year ago",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a record year for new-customer wins and points to a larger pipeline and a cash positive fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:35+08:00"
   }
 ]

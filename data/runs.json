@@ -11728,5 +11728,120 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2027-01-02T06:37:35+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2027-01-02-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 0,
+      "total": 4,
+      "failures": [
+        {
+          "name": "MILLERKNOLL, INC. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "KB HOME company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "Werewolf Therapeutics, Inc. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "Bridgeline Digital, Inc. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 4,
+      "checked": 4,
+      "rechecks": 4,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 16
+    },
+    "companies": [
+      {
+        "cik": "66382",
+        "company": "MILLERKNOLL, INC.",
+        "accession": "0000066382-26-000180",
+        "period_label": "quarter ended 28 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 4,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "795266",
+        "company": "KB HOME",
+        "accession": "0000795266-26-000085",
+        "period_label": "quarter ended 30 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 4,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1785530",
+        "company": "Werewolf Therapeutics, Inc.",
+        "accession": "0001193125-26-513492",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 2
+        }
+      },
+      {
+        "cik": "1378590",
+        "company": "Bridgeline Digital, Inc.",
+        "accession": "0001437749-26-040825",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 4 extractions: 0 figures confirmed, 0 mismatches, 16 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2027-01-02T06:07:58+08:00",
+      "watch_brief": "briefs/2027-01-02-watch.md",
+      "brief_says": null,
+      "saved_for_run": 0,
+      "match": null
+    },
+    "offline": false
   }
 ]
